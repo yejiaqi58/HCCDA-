@@ -1,0 +1,6665 @@
+{
+  "judgement": [
+    {
+      "id": 1,
+      "question": "AIGalery是一个旨在促进A!开发者之间合作与共享的平台。AlGalleny提供算法、镜像、模型、Workfow等AI数字资产的共享，开发者可以直接获取使用，但是开发者不可以将自己开发的模型、算法或数据集分享至市场，共享给个人或者公开共享。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 2,
+      "question": "AI测试任务采用分层结构设计，将AI测试任务分为多层架构，其中算法层主要关注是数据的精度、数量、安全和特征等。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 3,
+      "question": "AI己经进入实用阶段，Al落地并没有什么因难。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 4,
+      "question": "AI芯片也被称为AI加速器，是专门用于处理人工智能应用中的大量计算任务的功能模块，华为昇腾处理器是AI芯片的典型代表之一。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 5,
+      "question": "AI应用开发的需求分析中的问题抽象是指将现实场景的业务问题进行抽象建模，转化为AI技术领域的问题",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 6,
+      "question": "Al开发过程中，数据采集和数据处理是重要的前提步骤，有好数据才有好模型。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 7,
+      "question": "GPU和华为昇腾AI芯片均为AI专用芯片。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 8,
+      "question": "HiLensStudio提供云上集成开发环境及HiLensKit模拟器，但开发者无法在线部署AI应用。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 9,
+      "question": "HiLensStudio提供云上集成开发环境及HiLensKit模拟器。开发者可以在线开发、调试、模拟运行、部署AI应用。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 10,
+      "question": "ModeArts为开发者提供了全方位的一站式AI开发平台，涵盖了从数据准备，算法开发，模型训练到模型部署的整个流程，帮助开发者高效完成各个环节，节省了宝贵的时间和精力。无论是数据的清洗和准备，还是算法的开发和优化，ModelArts都能为开发者提供全面支持和便捷工具，助力实现快速而可靠的AI应用开发。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 11,
+      "question": "ModelArtsAlGallery不仅可以订阅官方发布算法，也支持用户发布自定义算法和订阅其他开发者分享的算法。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 12,
+      "question": "ModelArtsAlGallery构筑Al供需桥梁，共建共享AI生态社区。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 13,
+      "question": "ModelArts不仅提供了对Tensorflow、PyTorch、MindSpore等主流开源的AI开发框架的全面支持，而目还拥有一系列针对这些框架的优化和增强功能。然而，ModelArts暂时不支持开友者使用自研的算法框架，这主要是为了确保算法运行的稳定性和安全性，以及提供更好的用户体验。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 14,
+      "question": "ModelArts不仅提供了对Tensorflow、PyTorch、MindSpore等主流开源的Al开发框架的全面支持，而且还拥有一系列针对这些框架的优化和增强功能。然而，ModelArts暂时不支持开发者使用自研的算法框架，这主要是为了确保算法运行的稳定性和安全性，以及提供更好的用户体验。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 15,
+      "question": "ModelArts底层支持各种异构计算资源，开发者可以根据需要灵活选择使用，而不需要关心底层的技术。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 16,
+      "question": "ModelArts基于华为昇腾芯片实现了全栈自主可控。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 17,
+      "question": "ModelArts灵活支持多厂商多框架多功能模型统一纳管。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 18,
+      "question": "ModelArts囊括了Al落地的核心技术。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 19,
+      "question": "ModelArts是面向开发者的一站式AI开发平台，为开发者提供海量数据预处理和半自动化标注，支持大规模分布式训练、自动化模型生成，以及端-边-云模型按需部署。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 20,
+      "question": "ModelArts是一个一站式的开发平台，能够支撑开发者从数据到AI应用的全流程开发过程，包含数据处理、模型训练、模型管理、模型部罗等操作。此外，ModelArts还提供了AlGallery模块，允许开发者在平台内与其他开发者分享他们的模型，促进了更加紧密的合作和知识共享。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 21,
+      "question": "ModelArts提供了强大的分布式训练功能，能够同时进行多个任务的并行训练，从而大幅度缩短模型训练时间，提升训练效果。无论是规模庞大的数据集还是复杂的模型，ModelArts都能提供高效可靠的分布式训练解决方案。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 22,
+      "question": "ModelArts提供了自动化的模型训练和调优功能，开发者无需手动选择算法和调整超参数，便可轻松实现自动化的模型训练和调优。这一功能大大简化了开发者的工作流程，提高训练效率。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 23,
+      "question": "ModelArts为开发者提供了全方位的一站式AI开发平台，涵盖了从数据准备、算法开发、模型训练到模型部署的整个流程，帮助开发者高效完成各个环节，节省了宝贵的时间和情力，无论足数据的清洗和准备，还足算法的开发和优化，ModeLArts都能为开发者提供全面支持和便捷工具，助力实现快速而可靠的AI应用开发。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 24,
+      "question": "ModelArts自动学习是帮助实现Al应用的低门槛、高灵活、零代码的定制化模型开发工具。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 25,
+      "question": "ModelArts自动学习需要用户具备代码能力开发AI算法。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 26,
+      "question": "ModelBox提供了一套统—的端边云AI应用开发和运行时框架，帮助开发者快速开发音视频、NLP等AI应用，并将AI应用部署到云、边缘、端侧设备。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 27,
+      "question": "Turbo模式下，ModelArts训练平台支持任资源闲时自动对用户训练任务扩容，提高分布式并发水平，最高提升10倍训练速度。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 28,
+      "question": "差分隐私计算是在保证数据隐私安全的前提下，利用不同数据源合作训练模型，进一步突破数据的瓶颈。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 29,
+      "question": "端边云协同要求统一线上线下技术生态，统一AI架构，打通云/边/端A!数据流通道，实现边侧、端侧智能化。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 30,
+      "question": "华为AI解决方案中全场景是指公有云、私有云：各种边缘计算。物联网行业终端以及消费类终端等部属环境。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 31,
+      "question": "华为Ascend310主要用于训练场景。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 32,
+      "question": "华为Ascend910主要用于推理场景。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 33,
+      "question": "华为Ascend芯片采用Da Vinci Al技术架构。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 34,
+      "question": "华为HiLens服务包括云侧管理平台、云侧开发环境和AI应用开发框架",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 35,
+      "question": "华为MindSporeOn-Device执行支持整图下沉至Ascend芯片，避免额外的hostdevice交互开销。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 36,
+      "question": "华为MindSpore是一款支持端、边、云独立的和协同的统一训练和推理框架",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 37,
+      "question": "华为的AI全场景包括公有云、私有云、各种边缘计算、物联网行业终端以及消费类终端等端、边、云的部署环境.",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 38,
+      "question": "华为云EI的API服务调用，需要先获取账户的鉴权信息，如AK/SK。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 39,
+      "question": "华为云Hilens服务包括云侧管理平台，云侧开发环境和Al应用开发框架。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 40,
+      "question": "华为云Hilens平台支持第三方摄像头接入",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 41,
+      "question": "华为云HiLens平台支持鸿蒙设备接入。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 42,
+      "question": "华为云ModelArts提供高性价比的AI算力，支持多规格和多样化的AI算力，并提供大规模分布式i川练和推理加速能力。ModelArts训练作业故障需开发者手动恢复。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 43,
+      "question": "华为云内容审核服务只能对图片内容进行检测。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 44,
+      "question": "华为云人工智能算法聚焦感知智能、決策优化、认知智能三个领域，持续实现技术创新。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 45,
+      "question": "华为云文字识别服务暂时只能支持中文和英文两种语言",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 46,
+      "question": "华为云文字识别服务支持对手写文字进行识别",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 47,
+      "question": "华为云文字识别服务中使用了深度学习及数据处理技术。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 48,
+      "question": "华为云语音交互服务可支持多种方言，如四川话、粤语、间南语等。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 49,
+      "question": "华为云语音交互服务为有声阅读定制了专属的音色，可以让小说的发声加自然。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 50,
+      "question": "华为云自然语言服务包含语言理解、语言生成、机器翻译等原子能力。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 51,
+      "question": "机器学习和深度学习是人工智能领域两个相互独立、互相没有关联的分支，基于不同的理论基础来实现人工智能。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 52,
+      "question": "基于华为Hilens多模态AI开发套件可以便捷地构建智慧门店系统，分析客户在店情绪变化，通过客户的行为和表情判定客户在进店/体验/配车/洽谈和出店流程中体验情况。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 53,
+      "question": "基于应用场景、特征因子等进行数据集构建，在建构测试阶段的数据集时，需要尽可能地覆盖正式环境中各种各样的数据情况。构建数据集流程分为数据采集、数据清洗和特征工程三大步。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 54,
+      "question": "计算机视觉是一门研究如何使机器“看”的科学。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 55,
+      "question": "进行AI应用测试时，不同业务场景，关注不同的指标，评价的结果也不司，所以需要很语需求场景和侧重点，确定指标和相关定义。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 56,
+      "question": "开发者使用华为Hilens开发出新技能后，可分享给其他开发者做为模板，也能发布到技能市场供用户安装。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 57,
+      "question": "联邦学习是招在保证数据隐私安全的前提下，利用同样的数据源合作训炼模型，从而进一步突破数据的瓶颈。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 58,
+      "question": "名人识别是基于图像搜索技术的应用。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 59,
+      "question": "模型艺术是面向开发者的一站式人工智能开发平台，为开发者提供海量数据预处理和半自动化标注，支持大规模分布式训练.自动化模型生成，以及端-边-云模型按需部署。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 60,
+      "question": "目前常用的人工智能算法大多基于概率统计实现，所以具有一定的不确定性和概率性。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 61,
+      "question": "汽车在道路上自动驾驶时，能够基于AI技术自动检测和躲避障碍物。该人工智能应用场景主要运用了计算机视觉技术。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 62,
+      "question": "前沿科学技术过度依赖外部技术供应商可能带来安全和控制风险，因此需要提升自主可控性、加强核心竞争力，以抵御外部限制。在中国AI国产化进程中，昇腾云服务发挥着重要的作用，为此提供了国产化具腾AI集群和全栈解决方案生态迁移支撑方案。这些举措旨在推动中国在A领域的自主发展，确保技术安全和可控性，并为企业提供可靠的解决方案，以应对外部供应商限制带来的挑战。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 63,
+      "question": "强人工智能观点认为有可能制造出真正能推理和解决问题的智能机器，并且，这样的机器将被认为是有知觉的，有自我意识的。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 64,
+      "question": "人工智能是研究、开发用于模拟、延伸和扩展人的智能的理论、方法及应系统的一门新的技木科学，现阶段的人工智能已处于强人工智能阶段。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 65,
+      "question": "人工智能是研究、开发用于模拟、延伸和扩展人的智能的理论、方法及应用系统的一门新的技术科学，现阶段的人工智能已处于强人工智能价段。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 66,
+      "question": "深度学习的弱解释性会给现有AI系统带来安全性、稳定性的挑战，可能会造成恶性事件的发生。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 67,
+      "question": "深度学习是机器学习研究中的一个领域，它模仿人脑的机制来解释数据，例如图像，声音和文本，",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 68,
+      "question": "深度学习系统的弱解释性给现有的Al系统带来了安全性、稳定性不足的桃战。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 69,
+      "question": "昇腾NPU是一款具有强大AI算力的国产芯片。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 70,
+      "question": "世界上所有的问题都可以通过人工智能技术来解决。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 71,
+      "question": "是AI应用开发过程中非常重要的一步，理解数据从样本分布分析和负向样本分析两方面展开。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 72,
+      "question": "数据清洗完后需进一步分析理解，选择合适的数据参与模型训练和选代。数据分析理解并选择合适的数据参与模型训练和选代是AI应用开发过程中非常重要的一步，理解数据从样本分布分析和负向样本分析两方面展开。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 73,
+      "question": "数据是真实世界不同现象的抽象表达。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 74,
+      "question": "数据质量对于算法模型结果的好坏具有重要影响，所以在关注数据质量时，只需验证数据的准确性，其他方面可以忽略。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 75,
+      "question": "数据质量是数据工程师需要负责的，AI算法开发工程师无需关注。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 76,
+      "question": "数据质量与AI模型结果之间的关系是单向的，即数据质量越好，AI模型的输出结果就一定越好",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 77,
+      "question": "算法的偏见主要源于模型的偏见，例如在线广告商倾向于向女性用户展示商品价格更低的广告。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 78,
+      "question": "算法的偏见主要源于数据的偏见。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 79,
+      "question": "算法结果的好坏，主要与算法结构和复杂度有关，而数据质量和数据多样性对算法结果影响甚微",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 80,
+      "question": "图像识别是指利用计算机对图像进行分析和理解，以识别各种不同模式的目标和对象技术。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 81,
+      "question": "为了提升用户在AI开发过程中的算力资源利用效率，用户可以根据不同的任务需求，灵活选择不同的算力。比如，可以将低计算要求的任务分配给Ascend-Powered芯片，而将高计算需求的任务交给CPU算力，从而更高效地利用算力资源，提升整体的开发速度和效率。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 82,
+      "question": "文字识別服务基于图像预处理、表格提取、文字定位，文字识别、后处理校验等技术。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 83,
+      "question": "文字识别就是将图片或者扫描件中的文字转换成可编辑的文本，又称为OCR技术。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 84,
+      "question": "文字识别是指将图片或扫描件中的文字转换成可编辑的文本。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 85,
+      "question": "细粒度情感分析是华为云自然语言处理服务的一个应用场景。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 86,
+      "question": "相册自动分类是基于图像搜索技术的应用。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 87,
+      "question": "一般导致模型识别效果不好的数据样本大致可以分为两类：难例样本和新类别样本。其中难例样本分为两种类型，一是人可以准确识别，但AI很难识别的样本，比如检测街景中的车和人；二是人和AI都很难识别的样本，比如模糊图像中的车牌号。新类别样本，即AI模型没有\"学习过\"的样本，也就是当前的标签不覆盖的样本。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 88,
+      "question": "以图搜图运用了自然语言处理的技术。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 89,
+      "question": "应用于云端、边缘设备、移动终端的人工智能芯片规模不断增长，进一步解决人工智能的算力问题",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 90,
+      "question": "语音处理是研究语音发声过程、语音信号的统计特性、语音识别、机器合成以及语音感知等各种处理技术的统称。语音处理研究的主\n题主要包括语合识别、语音合成、语音唤醒、语愈理解、情感分析等。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 91,
+      "question": "语音处理是研究语音发声过程、语音信号的统计特性、语音识别、机器合成以及语音感知等各种处理技术的统称。语音处理研究的主题主要包括语音识别、语音合成、语音唤醒、语意理解、情感分析等。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 92,
+      "question": "在AI落地应用过程中，我们都应该设置一些人为的约束条件来提升样本质量，从而提高AI的识别成功率，比如在人脸识别应用中，我们可以提示用户不要佩戴眼镜、不遮挡脸部，不俯头仰视等。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 93,
+      "question": "在AI应用开发的需求分析中，问题抽象指的是将现实场景的业务问题进行抽象建模然后转化为AI技术领域的问题。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 94,
+      "question": "在Al落地应用过程中，我们都应该设一些人为的约束条件来提升样本质量，从而提高AI的识别成功率，比如在人脸识别应用中，我们可以提示用户不要佩盛服镜、不遮挡脸部，不俯头口视等。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 95,
+      "question": "在建筑施工现场，基于定制化的区像识别目标检测系统，可实时监测现场人员是否佩戴交全帽，以降低安全风险",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 96,
+      "question": "中级计算机视觉任务，可以分为分类、检测和分割。若在图像中定位图像中目标的位置，并且判断目标物是什么，属于分类任务。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 97,
+      "question": "自动车辆定损属于人工智能在保险领域的应用。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 98,
+      "question": "自动学习功能可以根据标注数据自动设计模型、自动调参、自动训练、自动压缩和部署模型，不需要代码编写和模型开发经验。开发者只需三步，标注数据、自动训练、部署模型，即可完成模型构建。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 99,
+      "question": "自然语言处理技术可以理解为：自然语言+处理",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 100,
+      "question": "自然语言处理可以分为语言理解和语言生成两大范畴，其中从专利申报文件中，抽取专利申报人，创新点等实体，属于语言生成的范畴",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 101,
+      "question": "自然语言处理可以分为语言理解和语言生成两大范畴，其中对电商顾客的商品评论文本进行分析，生成出该评论为好评还是差评的结论，主要用了自然语言处理中的语言生成技术。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 102,
+      "question": "自然语言处理可以分为语言理解和语言生成两大范畴，其中对新闻稿件分析其主题，如政治，经济，军事等，然后生成不同类别的专栏的应用场景，主要用了自然语言处理中的语言生成技术。",
+      "answer": false,
+      "points": 1
+    },
+    {
+      "id": 103,
+      "question": "自然语言处理研究如何用机器处理人类的语言，并让计算机理解和生成人类语言。",
+      "answer": true,
+      "points": 1
+    },
+    {
+      "id": 104,
+      "question": "做Al应用测试时，要注重对测试效果不好的样本进行分析，分析这些样本识别不好的原因，快速整理出规律，可牵引下一阶段AI应用的优化方向。",
+      "answer": true,
+      "points": 1
+    }
+  ],
+  "single_choice": [
+    {
+      "id": 1,
+      "question": "\"脏数据\"通常指的是在数据集中存在的不符合预期格式或具有识导性的数据，包括错误值、缺失值或重复值等，对数据分析和建模产生负面影响。例如用户数据库中存在着重复的用户记录，会对用户数据分析结果产生影响。上述脏数据可以通过以下哪一种方法处理?",
+      "options": [
+        {
+          "label": "A",
+          "text": "模型调参"
+        },
+        {
+          "label": "B",
+          "text": "数据清洗"
+        },
+        {
+          "label": "C",
+          "text": "特征提取"
+        },
+        {
+          "label": "D",
+          "text": "特征选择"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 2,
+      "question": "2018年，华为推出全栈全场景AI解决方案。该解决方案中，哪一款产品提供了AI框架的能力？",
+      "options": [
+        {
+          "label": "A",
+          "text": "应用使能"
+        },
+        {
+          "label": "B",
+          "text": "MindSpore"
+        },
+        {
+          "label": "C",
+          "text": "CANN"
+        },
+        {
+          "label": "D",
+          "text": "Ascend"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 3,
+      "question": "2020年的新冠肺炎席卷全球，很多地方的政府要求员工在公司园区办公期间要全程佩戴口罩，预防新冠肺炎。考虑到员工的健康以及政府的规定，公司在园区可以使用部署了计算机视觉模型的摄像头来监控员工是否佩戴口罩。当摄像头检测到有人没有佩戴口罩，和园区的扩音设备联动发出提醒。以上场景主要使用了以下哪一项计算机视觉的技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像检索"
+        },
+        {
+          "label": "B",
+          "text": "图像分类"
+        },
+        {
+          "label": "C",
+          "text": "实例分割"
+        },
+        {
+          "label": "D",
+          "text": "物体检测"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 4,
+      "question": "A1测试采用分层架构设计，根据数据和工具链将不同层划分为两大测试模块，其中包括算法层和应用层测试的是哪以下哪一项?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AI计算平台测试"
+        },
+        {
+          "label": "B",
+          "text": "AI计算模型测试"
+        },
+        {
+          "label": "C",
+          "text": "AI应用测试"
+        },
+        {
+          "label": "D",
+          "text": "AI数据可靠性测试"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 5,
+      "question": "AIGallery华为云AI知识与实训社区，为高校科研机构、AI应用开发商、解决方案集成商、企业级/个人开发者等群体，提供安全、开放的共享及交易环节，加速AI资产的开发与落地，保障AI开发生态链上各参与方高效地实现各自的商业价值。以下关于AIGallery描述错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "体系化AI，AI学习有指导"
+        },
+        {
+          "label": "B",
+          "text": "多样化AI资产，AI开发更高效"
+        },
+        {
+          "label": "C",
+          "text": "定制化AI模型，AI开发个性化"
+        },
+        {
+          "label": "D",
+          "text": "场景化AI案例，应用落地零门槛"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 6,
+      "question": "AI测试采用分层架构设计，根据数据和工具链将不同层划分为两大测试模块，其中包括算法层和应用层测试的是哪以下哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Al计算平台测试"
+        },
+        {
+          "label": "B",
+          "text": "Al计算模型测试"
+        },
+        {
+          "label": "C",
+          "text": "Al应用测试"
+        },
+        {
+          "label": "D",
+          "text": "Al数据可靠性测试"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 7,
+      "question": "AI测试流程中的特征因子分析是指对A!模型进行测试时，针对输入数据的各种特征因素进行分析和评估，以确定对模型性能影响最大的特征因子，从而为模型的改进和优化提供指导。以下关于A1测试流程中特征因子分析表述正确的是以下哪一项?",
+      "options": [
+        {
+          "label": "A",
+          "text": "特征因子分析，其实就是从输入数据出发，分析哪些因素会影响模型结果"
+        },
+        {
+          "label": "B",
+          "text": "只要算法模型好，不管什么数据都可以得到好结果"
+        },
+        {
+          "label": "C",
+          "text": "只要数据质量好，输入算法模型中就可以得到不错的结构"
+        },
+        {
+          "label": "D",
+          "text": "特征因子分析为后续数据采集提供依据，输入数据的质量不影响型的输出效果"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 8,
+      "question": "AI测试任务采用分层结构设计，根据数据和工具链将不同层划分为两大测试模块，不属于AI计算平台测试的是以下哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "算法层"
+        },
+        {
+          "label": "B",
+          "text": "框架层"
+        },
+        {
+          "label": "C",
+          "text": "芯片层"
+        },
+        {
+          "label": "D",
+          "text": "算子层"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 9,
+      "question": "AI测试任务采用分层结构设计，自下而上一共分为几层，以下哪一项是正确的?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "5"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "answer": "4",
+      "points": 2
+    },
+    {
+      "id": 10,
+      "question": "AI技术的发展需要强大的算法支持，同时离不开充足的计算资源支撑，从而使能模型处理海量数据，让AI技术真正发挥应有的价值。ModelArts作为一站式AI开发平台，不支持以下哪一项计算资源？",
+      "options": [
+        {
+          "label": "A",
+          "text": "GPU实例"
+        },
+        {
+          "label": "B",
+          "text": "CPU实例"
+        },
+        {
+          "label": "C",
+          "text": "NPU实例"
+        },
+        {
+          "label": "D",
+          "text": "TPU实例"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 11,
+      "question": "AI模型的评测指标主要分为精度指标和性能指标，以下哪一项不属于常用的性能指标？",
+      "options": [
+        {
+          "label": "A",
+          "text": "FPS(FramesPerSecond)"
+        },
+        {
+          "label": "B",
+          "text": "FLOPs(Floating-pointOperationsPerSecond)"
+        },
+        {
+          "label": "C",
+          "text": "QPS(QueryPerSecond)"
+        },
+        {
+          "label": "D",
+          "text": "F1值"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 12,
+      "question": "AI算法观试的核心是对AI模型的泛化能力进行评估，泛化能力是指AI算法对未见过的样本的适应能力，因此我们需要采集一批未见过的样本来构建一份测试数据集，以下哪种数据采集方式是不能使用的？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Al应用上线后，在合法合规的前提下，通过后台搜集真实的业务数据"
+        },
+        {
+          "label": "B",
+          "text": "线下搜集合法合规的历史数据"
+        },
+        {
+          "label": "C",
+          "text": "直接下载使用网络上的任何数据"
+        },
+        {
+          "label": "D",
+          "text": "向第三方数据公司采购合法合规的数据"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 13,
+      "question": "AlGallery华为云AI知识与实训社区，为高校科研机构、AI应用开发商、解决方案集成商、企业级/个人开发者等群体，提供安全、开放",
+      "options": [
+        {
+          "label": "A",
+          "text": "的共享及交易环节，加速AI资产的开发与落地，保障AI开发生态链上各参与方高效地实现各自的商业价值。以下关于AIGallery描述错误"
+        },
+        {
+          "label": "B",
+          "text": "的是哪一项？"
+        },
+        {
+          "label": "C",
+          "text": "体系化AI，AI学习有指导"
+        },
+        {
+          "label": "D",
+          "text": "多样化AI资产，AI开发更高效"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 14,
+      "question": "Al测试采用分层架构设计，根据数据和工具链将不同层划分为两大测试模块，其中包括算法层和应用层测试的是哪以下哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "AI计算平台测试"
+        },
+        {
+          "label": "B",
+          "text": "Al计算模型测试"
+        },
+        {
+          "label": "C",
+          "text": "AI应用测试"
+        },
+        {
+          "label": "D",
+          "text": "Al数据可靠性测试"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 15,
+      "question": "Al测试任务采用分层结构设计，其中关注业务层的相关指标，如功能是否完整，业务指标是否有提升等是以下哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "算法层"
+        },
+        {
+          "label": "B",
+          "text": "算子层"
+        },
+        {
+          "label": "C",
+          "text": "应用层"
+        },
+        {
+          "label": "D",
+          "text": "模型层"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 16,
+      "question": "Al测试任务采用分层结构设计，自下而上一共分为几层，以下哪一项是正确的？",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "5"
+        },
+        {
+          "label": "D",
+          "text": "6"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 17,
+      "question": "Al应用构建和测试中，以下哪一项不是数据团队需要负责的工作？",
+      "options": [
+        {
+          "label": "A",
+          "text": "数据清洗"
+        },
+        {
+          "label": "B",
+          "text": "数据标注"
+        },
+        {
+          "label": "C",
+          "text": "模型训练"
+        },
+        {
+          "label": "D",
+          "text": "数据质检"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 18,
+      "question": "HilensStudio在华为Hilens管理控制合哪个功能模块下？",
+      "options": [
+        {
+          "label": "A",
+          "text": "设备管理"
+        },
+        {
+          "label": "B",
+          "text": "技能开发"
+        },
+        {
+          "label": "C",
+          "text": "数据管理"
+        },
+        {
+          "label": "D",
+          "text": "技能空间"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 19,
+      "question": "MaskDetection技能模板提供了口罩检测技能，针对每个人，若没有检测到人脸，也没有检测到口罩，则会显示什么信息？",
+      "options": [
+        {
+          "label": "A",
+          "text": "None"
+        },
+        {
+          "label": "B",
+          "text": "Nan"
+        },
+        {
+          "label": "C",
+          "text": "Error"
+        },
+        {
+          "label": "D",
+          "text": "Unknown"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 20,
+      "question": "MaskDetection技能模板提供了口罩检测技能，针对每个人，以下哪种检测框不会被输出？",
+      "options": [
+        {
+          "label": "A",
+          "text": "person"
+        },
+        {
+          "label": "B",
+          "text": "head"
+        },
+        {
+          "label": "C",
+          "text": "face"
+        },
+        {
+          "label": "D",
+          "text": "mask"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 21,
+      "question": "ModelArtsAI开发平台支持算法的便捷迁移以及资源的高效利用，该平台属于以下哪一项华为全栈AI解决方案的架构层？",
+      "options": [
+        {
+          "label": "A",
+          "text": "昇腾芯片层"
+        },
+        {
+          "label": "B",
+          "text": "芯片使能层"
+        },
+        {
+          "label": "C",
+          "text": "计算框架层"
+        },
+        {
+          "label": "D",
+          "text": "应用使能层"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 22,
+      "question": "ModelArts是面向AI开发者的一站式开发平台，“一站式\"是指AI开发的各个环节，包括数据处理、算法开发、模型训练、模型部署都可以ModelArts上完成。以下关于ModelArts的描述错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "一站式：开\"箱\"即用，涵盖AI开发全流程，包含数据处理、模型开发、训练、管理、部署功能，可灵活使用其中一个或多个功能"
+        },
+        {
+          "label": "B",
+          "text": "易上手：提供多种预置模型，开源模型想用就用；模型超参自动优化，简单快速；零代码开发，简单操作训练出自己的模型"
+        },
+        {
+          "label": "C",
+          "text": "灵活：支持多种开源框架(PyTorch、MindSpore等)，但是不支持TensorFlow"
+        },
+        {
+          "label": "D",
+          "text": "高性能：优化深度模型推理中GPU的利用率，加速云端在线推理；可生成在Ascend芯片上运行的模型，实现高效端边推理"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 23,
+      "question": "ModelArts是面向Al开发者的一站式开发平台，ModelArts支持Tensorflow、PyTorch、MindSpore等主流开源的Al开发框架，也支持开发者使用自研的算法框架，匹配开发者的使用习惯。ModelArts支持的华为自研Al框架是以下哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Pytorch"
+        },
+        {
+          "label": "B",
+          "text": "Tensorflow"
+        },
+        {
+          "label": "C",
+          "text": "MindSpore"
+        },
+        {
+          "label": "D",
+          "text": "PaddlePaddle"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 24,
+      "question": "ModeLArts是为AI开发者提供的一站式AI开发平台。为了满足开发者的需求，ModelArts对当前主流的开源大模型进行了昇腾芯片和MindSpore引擎的适配工作。如果开发者想要基于ModelArts进行一键推理部署开源大模型，可以在以下哪个平台订阅支持的模型？",
+      "options": [
+        {
+          "label": "A",
+          "text": "AlGallery"
+        },
+        {
+          "label": "B",
+          "text": "控制台"
+        },
+        {
+          "label": "C",
+          "text": "MindSpore"
+        },
+        {
+          "label": "D",
+          "text": "PyTorch"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 25,
+      "question": "ModelArts训练平台不支持以下哪种模式?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Quick模式"
+        },
+        {
+          "label": "B",
+          "text": "Turbo模式"
+        },
+        {
+          "label": "C",
+          "text": "Economic模式"
+        },
+        {
+          "label": "D",
+          "text": "Regular模式"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 26,
+      "question": "ModelArts作为一站式AI开发平台，重视模型训练数据的数量、数据质量以及数据多样性这些关键因素。ModelArts提供的数据集管理功能不包括以下哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "上传和下载数据集"
+        },
+        {
+          "label": "B",
+          "text": "数据集切分"
+        },
+        {
+          "label": "C",
+          "text": "数据集标注"
+        },
+        {
+          "label": "D",
+          "text": "数据集的采集"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 27,
+      "question": "背景噪音，麦克风收音质量低下，会影响以下哪个人工智能应用？",
+      "options": [
+        {
+          "label": "A",
+          "text": "计算机视觉"
+        },
+        {
+          "label": "B",
+          "text": "自然语言外理"
+        },
+        {
+          "label": "C",
+          "text": "语音交互"
+        },
+        {
+          "label": "D",
+          "text": "推荐系统"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 28,
+      "question": "传统的企业会议结论的落实，往往需要秘书整理输出会议纪要，而有了华为云语音交互服务后，可以对会议记录的音频文件，进行快速的识别，转化成文字，方便进行会议记录。在该场景中，适合调用以下华为云语音交互服务的哪一项功能模块？",
+      "options": [
+        {
+          "label": "A",
+          "text": "实时语音识别"
+        },
+        {
+          "label": "B",
+          "text": "一句话识别"
+        },
+        {
+          "label": "C",
+          "text": "录音文件识别"
+        },
+        {
+          "label": "D",
+          "text": "语音合成"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 29,
+      "question": "大模型具有强大的学习和处理能力，极速推动人工智能技术发展，引起全球关注。2022年哪个大模型的发布让人们开始普遍关注大模型，以下正确的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "盘古大模型"
+        },
+        {
+          "label": "B",
+          "text": "ChatGPT"
+        },
+        {
+          "label": "C",
+          "text": "ChatGPT-4"
+        },
+        {
+          "label": "D",
+          "text": "文心一言"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 30,
+      "question": "电商领域评论的正负面评价分析可以使用华为云自然语言处理服务的哪个API来实现?",
+      "options": [
+        {
+          "label": "A",
+          "text": "热词挖掘"
+        },
+        {
+          "label": "B",
+          "text": "信息抽取"
+        },
+        {
+          "label": "C",
+          "text": "细粒度情感分析"
+        },
+        {
+          "label": "D",
+          "text": "语义匹配"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 31,
+      "question": "各大航空公司每天都会接到大量的客户查询和反馈电话，人工客服的成本对于航空公司来说是不小的负担。假设您是某航空公司的客户",
+      "options": [
+        {
+          "label": "A",
+          "text": "服务部经理，为了降低客服的成本，可以考虑以下哪一项自然语言处理技术？"
+        },
+        {
+          "label": "B",
+          "text": "智能问答"
+        },
+        {
+          "label": "C",
+          "text": "舆情分析"
+        },
+        {
+          "label": "D",
+          "text": "文本分类"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 32,
+      "question": "关键词提取属于自然语言处理服务的哪种原子能力？",
+      "options": [
+        {
+          "label": "A",
+          "text": "自然语言处理基础"
+        },
+        {
+          "label": "B",
+          "text": "语言理解"
+        },
+        {
+          "label": "C",
+          "text": "语言生成"
+        },
+        {
+          "label": "D",
+          "text": "机器翻译"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 33,
+      "question": "华为云盎古大模型参数量级别为以下哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "千亿级参数晕"
+        },
+        {
+          "label": "B",
+          "text": "百亿级参数量"
+        },
+        {
+          "label": "C",
+          "text": "千万级会数量"
+        },
+        {
+          "label": "D",
+          "text": "百万级参数量"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 34,
+      "question": "华为云的图像标签功能可准确识别视频、图像内容、提高检索效率和精度，从而使得个性化推荐、内容检索和分发更为有效，这种应用场景的名称是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图片审核"
+        },
+        {
+          "label": "B",
+          "text": "场景分析"
+        },
+        {
+          "label": "C",
+          "text": "智能相册"
+        },
+        {
+          "label": "D",
+          "text": "目标检测"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 35,
+      "question": "华为云的图像标签功能可准确识别视频、图像内容、提高检索效率和精度，从而使得个性化推荐、内容检索和分发更为有效，这种应用场景的名称是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "文字识别"
+        },
+        {
+          "label": "B",
+          "text": "场景分析"
+        },
+        {
+          "label": "C",
+          "text": "智能相册"
+        },
+        {
+          "label": "D",
+          "text": "目标检测"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 36,
+      "question": "华为云内容审核服务可以检测图片中是否包含有恶心、恐怖、抽烟、吸毒等内容，这个内容应用场景属于以下哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "涉政暴恐检测"
+        },
+        {
+          "label": "B",
+          "text": "不良场景检测"
+        },
+        {
+          "label": "C",
+          "text": "政治敏感人物检测"
+        },
+        {
+          "label": "D",
+          "text": "广告信息检测"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 37,
+      "question": "华为云盘古大模型参数量级别为以下哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "干亿级参数量"
+        },
+        {
+          "label": "B",
+          "text": "百亿级参数量"
+        },
+        {
+          "label": "C",
+          "text": "干万级参数量"
+        },
+        {
+          "label": "D",
+          "text": "百万级参数量"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 38,
+      "question": "华为云自然语言服务可以基于海量文本，运用语法分析技术，快速获取用户关注的热点，请问这个应用场景的名称是以下哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "语义匹配"
+        },
+        {
+          "label": "B",
+          "text": "信息抽取"
+        },
+        {
+          "label": "C",
+          "text": "细粒度情感分析"
+        },
+        {
+          "label": "D",
+          "text": "热词挖掘"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 39,
+      "question": "基于海量词库＋深度学习+GCN-文本分类等楼型，可自动识别出文本中出;现的涉政涉黄、广告、辱骂灌水等内容，这是哪一种服务提供的功能？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图片审核"
+        },
+        {
+          "label": "B",
+          "text": "文本审核"
+        },
+        {
+          "label": "C",
+          "text": "语音审核"
+        },
+        {
+          "label": "D",
+          "text": "视频审核"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 40,
+      "question": "计算机视觉技术广泛地应用在生活中，比如祖辈的老照片比较模糊，可以基于计算机视觉技术将模糊的老照片转化成清晰的图像。以上该场景主要用了以下哪一项计算机视觉技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "超分辨重建"
+        },
+        {
+          "label": "B",
+          "text": "图像修复"
+        },
+        {
+          "label": "C",
+          "text": "物体检测"
+        },
+        {
+          "label": "D",
+          "text": "图像分割"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 41,
+      "question": "计算机视觉可以从底层到上层分为图像处理、图像分析、图像理解三个层次。其中对于图像中的边缘、朝向、纹理进行分析属于以下哪一项层次？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像处理"
+        },
+        {
+          "label": "B",
+          "text": "图像分析"
+        },
+        {
+          "label": "C",
+          "text": "图像理解"
+        },
+        {
+          "label": "D",
+          "text": "以上选项均不正确"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 42,
+      "question": "假如要通过AI来判断一张图片中有多少辆汽车，可以通过以下哪种技术来实现？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像分类"
+        },
+        {
+          "label": "B",
+          "text": "超分辨率重建"
+        },
+        {
+          "label": "C",
+          "text": "目标检测"
+        },
+        {
+          "label": "D",
+          "text": "图像检索"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 43,
+      "question": "可以使用ModelArts对图片数据进行在线标注，以下哪一项不属于标注特征？",
+      "options": [
+        {
+          "label": "A",
+          "text": "标注框数量"
+        },
+        {
+          "label": "B",
+          "text": "标注框尺寸"
+        },
+        {
+          "label": "C",
+          "text": "标注框纵横比"
+        },
+        {
+          "label": "D",
+          "text": "标注框颜色"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 44,
+      "question": "面向众多开发者，ModelArts提供了Codelab功能。关于codelab的描达，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "案例内容秒级接入与分享"
+        },
+        {
+          "label": "B",
+          "text": "Serverless化实例管理"
+        },
+        {
+          "label": "C",
+          "text": "不能通过pip安装Python模块"
+        },
+        {
+          "label": "D",
+          "text": "内置免费算力＋规格按需切换"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 45,
+      "question": "您是一个摄影公司的网站前端工程师，发现最近部分公司网站上的版权图片被他人非法获取并在其他平台上传播牟利，以下哪一项华为云服务可以用于构建防盗版机制，维护公司权益?",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像识别服务"
+        },
+        {
+          "label": "B",
+          "text": "图像搜索服务"
+        },
+        {
+          "label": "C",
+          "text": "文字识别服务"
+        },
+        {
+          "label": "D",
+          "text": "图像审核服务"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 46,
+      "question": "评测指标一般分为两大类：精度指标和性能指标。精度指标在不同的AI技术领域有不同的常用指标，以下目标检测中常用的评测指标是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "准确率"
+        },
+        {
+          "label": "B",
+          "text": "mAP"
+        },
+        {
+          "label": "C",
+          "text": "mloU"
+        },
+        {
+          "label": "D",
+          "text": "CRR"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 47,
+      "question": "人工智能的发展阶段可以被划分为不同的层次，根据当前的发展情况，以下关于目前人工智能所处的阶段的描述，正确的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "机器可以像人类一样会计算，能够传递信息，属于计算智能阶段"
+        },
+        {
+          "label": "B",
+          "text": "机器可以看懂和听懂，做出判断，并能够采取一些简单行动，属于感知智能阶段"
+        },
+        {
+          "label": "C",
+          "text": "机器可以像人类一样理解、思考与决策，属于认知智能阶段"
+        },
+        {
+          "label": "D",
+          "text": "人工智能处于感知智能向认知智能的过渡阶段"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 48,
+      "question": "人工智能的发展经历了多次低谷和热潮，现在的人工智能是处于第几次热潮？",
+      "options": [
+        {
+          "label": "A",
+          "text": "1次"
+        },
+        {
+          "label": "B",
+          "text": "2次"
+        },
+        {
+          "label": "C",
+          "text": "3次"
+        },
+        {
+          "label": "D",
+          "text": "4次"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 49,
+      "question": "人工智能应用落地面临诸多挑战，其中关于数据挑战的描述，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "数据质量差"
+        },
+        {
+          "label": "B",
+          "text": "标注成本低"
+        },
+        {
+          "label": "C",
+          "text": "多源异构数据"
+        },
+        {
+          "label": "D",
+          "text": "数据合规性要求高"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 50,
+      "question": "认知智能是指机器具有主动思考和理解的能力，不用人类事先编程就可以实现自我学习，有目的推理并与人类自然交互。请问以下哪一",
+      "options": [
+        {
+          "label": "A",
+          "text": "选项属于认知智能阶段的成果？"
+        },
+        {
+          "label": "B",
+          "text": "可以识别人脸的摄像头"
+        },
+        {
+          "label": "C",
+          "text": "可以听懂语言的音箱"
+        },
+        {
+          "label": "D",
+          "text": "完全独立驾驶的无人驾驶汽车"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 51,
+      "question": "如果模型对具有同一规律、但从未见过的数据也能给出正确的输出，则表示该模型有较好的泛化能力。评估模型的泛化能力需要一份测试数据集，我们不能采用以下哪种方式来构建测试数据集？",
+      "options": [
+        {
+          "label": "A",
+          "text": "从已使用的训练数据集中取出一部分数据来作为测试数据集"
+        },
+        {
+          "label": "B",
+          "text": "在开始训练Al模型之前，就提前划分好训练集和测试集，这里的测试集用作评估模型的测试数据集"
+        },
+        {
+          "label": "C",
+          "text": "额外采集一批贴近应用场景的数据集作为测试数据集"
+        },
+        {
+          "label": "D",
+          "text": "A应用上线后，在合法合规的前提下，通过业务后台搜集真实的应用场景数据作为测试数据集"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 52,
+      "question": "如果某应用部署场景特征为数据吞吐量大，且要求推理时延要尽量低，那更适合部署为以下哪种服务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "批量推理"
+        },
+        {
+          "label": "B",
+          "text": "边缘服务"
+        },
+        {
+          "label": "C",
+          "text": "在线服务"
+        },
+        {
+          "label": "D",
+          "text": "端侧推理"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 53,
+      "question": "如果在实际使用场景中无法设置约束条件，我们需要在训练阶段尽可能覆盖各种特征因子和应用场景，以使模型能够在训练阶段就能够识别到各种可能影响模型效果的因素。在这种情况下，我们可以通过以下哪一项提高模型的鲁棒性和泛化能力？",
+      "options": [
+        {
+          "label": "A",
+          "text": "场景分析"
+        },
+        {
+          "label": "B",
+          "text": "评测指标"
+        },
+        {
+          "label": "C",
+          "text": "数据构建"
+        },
+        {
+          "label": "D",
+          "text": "方案制定"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 54,
+      "question": "摄像头有了Al技术的加持，可以实现人脸识别，这属于哪一阶段的人工智能？",
+      "options": [
+        {
+          "label": "A",
+          "text": "计算智能"
+        },
+        {
+          "label": "B",
+          "text": "运算智能"
+        },
+        {
+          "label": "C",
+          "text": "感知智能"
+        },
+        {
+          "label": "D",
+          "text": "认知智能"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 55,
+      "question": "手机厂商可以分析用户的手机产品评论，从中获取用户对于手机的关注重点，这种技术称为？",
+      "options": [
+        {
+          "label": "A",
+          "text": "语义匹配"
+        },
+        {
+          "label": "B",
+          "text": "热词挖掘"
+        },
+        {
+          "label": "C",
+          "text": "信息抽取"
+        },
+        {
+          "label": "D",
+          "text": "情感分析"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 56,
+      "question": "图片原作者可以在查盗图APP中上传盗版图片进行维权，这使用了华为云哪种API服务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像搜索"
+        },
+        {
+          "label": "B",
+          "text": "文字识别"
+        },
+        {
+          "label": "C",
+          "text": "语音交互"
+        },
+        {
+          "label": "D",
+          "text": "内容审核"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 57,
+      "question": "文本摘要属于自然语言处理服务中的哪一块原子能力？",
+      "options": [
+        {
+          "label": "A",
+          "text": "语言生成"
+        },
+        {
+          "label": "B",
+          "text": "机器翻译"
+        },
+        {
+          "label": "C",
+          "text": "语言理解"
+        },
+        {
+          "label": "D",
+          "text": "自然语言处理基础"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 58,
+      "question": "文字识别应用场景中，可根据特征因子设置约束条件，引导用户拍摄高质量图片，提升识别率。关于文字识别特征因子的描述，以下错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图片清晰度：拍摄时确保图像清晰，避免模瑚或有噪点的图像，这样可以提高文字的可见度，从而提高识别率"
+        },
+        {
+          "label": "B",
+          "text": "文字对齐：将要识别的文字对齐到水平或垂直方向，可以减少文字扭曲和倾斜，提高模型的识别准确性"
+        },
+        {
+          "label": "C",
+          "text": "文字颜色：文字颜色也是影响文字识别的重要特征因子，统一文字颜色可以大大提高模型的识别准确性"
+        },
+        {
+          "label": "D",
+          "text": "文字大小：文字的大小对文字识别也有影响，过小或过大的文字可能会影响识别的准确性，因此文大小是一个重要的特征因子"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 59,
+      "question": "无人收银台可以自动化收银节省人力成本，同时AI结账提高消费者体验，这其中运用了哪种华为云API服务技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像搜素"
+        },
+        {
+          "label": "B",
+          "text": "文字识别"
+        },
+        {
+          "label": "C",
+          "text": "图像识别"
+        },
+        {
+          "label": "D",
+          "text": "内容审核"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 60,
+      "question": "无人收银台可以自动化收银节省人力成本，同时AI结账提高消费者体验，这其中运用了哪种华为云API服务技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像搜索"
+        },
+        {
+          "label": "B",
+          "text": "文字识别"
+        },
+        {
+          "label": "C",
+          "text": "图像识别"
+        },
+        {
+          "label": "D",
+          "text": "语音交互"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 61,
+      "question": "物流电子面单识别，属于华为云文字识别服务的哪种应用场景？",
+      "options": [
+        {
+          "label": "A",
+          "text": "通用类OCR"
+        },
+        {
+          "label": "B",
+          "text": "票据类OCR"
+        },
+        {
+          "label": "C",
+          "text": "证件类OCR"
+        },
+        {
+          "label": "D",
+          "text": "行业类OCR"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 62,
+      "question": "新员工入职总会有大量的文档需要学习，同时在接手工作时，也需要查阅大量的文档。您是某头部公司的能力发展部技术经理，为了快速培养新人，方便新人查阅学习文档，可以考虑以下哪一项自然语言处理技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "情感分类"
+        },
+        {
+          "label": "B",
+          "text": "舆情分析"
+        },
+        {
+          "label": "C",
+          "text": "摘要生成"
+        },
+        {
+          "label": "D",
+          "text": "文本分类"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 63,
+      "question": "许多电商购物网站，支持根据消费者提供的商品图片，比如衣服，来搜索电商平台上类似款式的商品，从而推荐给消费者。以上场景使用了以下哪一项计算机视觉的技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像检索"
+        },
+        {
+          "label": "B",
+          "text": "图像分类"
+        },
+        {
+          "label": "C",
+          "text": "实例分割"
+        },
+        {
+          "label": "D",
+          "text": "物体检测"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 64,
+      "question": "以下不属于华为AI全栈全场景解决方案的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "ModelArts"
+        },
+        {
+          "label": "B",
+          "text": "昇腾系列芯片"
+        },
+        {
+          "label": "C",
+          "text": "深度学习框架MindSpore"
+        },
+        {
+          "label": "D",
+          "text": "MapReduce服务"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 65,
+      "question": "以下关丁强人工智能的描述，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "机器被认为是有知觉的，有自我意识的"
+        },
+        {
+          "label": "B",
+          "text": "机器可以独立思考问题并制定解决问题的最优方案"
+        },
+        {
+          "label": "C",
+          "text": "机器有自己的价值观和世界观体系"
+        },
+        {
+          "label": "D",
+          "text": "机器并不真正拥有智能"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 66,
+      "question": "以下关于AIGallery的说法，错误的是？",
+      "options": [
+        {
+          "label": "A",
+          "text": "AlGallery是构建AI供需桥梁，共建共享AI的生态社区"
+        },
+        {
+          "label": "B",
+          "text": "AlGallery不适合零Al基础的用户使用"
+        },
+        {
+          "label": "C",
+          "text": "AlGallery上提供数据、算法、模型、Notebook等AI资产"
+        },
+        {
+          "label": "D",
+          "text": "AlGallery上的Al资产可以在ModelArts上使用"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 67,
+      "question": "以下关于AI技术在医疗领域应用的描述，哪一项是错误的？",
+      "options": [
+        {
+          "label": "A",
+          "text": "有望帮助医生发现更有价值的罕见病状"
+        },
+        {
+          "label": "B",
+          "text": "利用NLP、知识图谱、计算机视觉等协助推理、诊疗"
+        },
+        {
+          "label": "C",
+          "text": "降低发现候选药物所需时长"
+        },
+        {
+          "label": "D",
+          "text": "增加新药研发的成本"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 68,
+      "question": "以下关于ModelArts模型仓库的描述中，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "支持A算法以docker镜像的形乡式发布推理服务，有效保护三方模型资产"
+        },
+        {
+          "label": "B",
+          "text": "支持算法以模型文件的形式直接发布推理服务，模型上线更灵活更高效"
+        },
+        {
+          "label": "C",
+          "text": "不支持外部模型导入到ModelArts平台"
+        },
+        {
+          "label": "D",
+          "text": "支持不同A模型的独立维护和升级"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 69,
+      "question": "以下关于ModelArts自动学习的描述，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "能够自动做数据增强"
+        },
+        {
+          "label": "B",
+          "text": "能够自动搜索最佳的神经网络架构，超参数"
+        },
+        {
+          "label": "C",
+          "text": "不适合AI初学者使用"
+        },
+        {
+          "label": "D",
+          "text": "可实现零代码训练一个AI模型"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 70,
+      "question": "以下关于ModelArts自动学习的描述，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "自动学习功能根据标注数据自动设计模型自动调参自动训练，自动压缩和部署模型"
+        },
+        {
+          "label": "B",
+          "text": "开发者需要专业的开发基础和编码能力"
+        },
+        {
+          "label": "C",
+          "text": "自动学习会自动搜索最佳的神经网络架构，超参数，并自动做数据增强"
+        },
+        {
+          "label": "D",
+          "text": "自动学习无需用户编码和调参"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 71,
+      "question": "以下关于ModelArts自动学习的描述中，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "自动学习是帮助实现AI应用的低门槛、高灵活、零代码的定制化模型开发工具"
+        },
+        {
+          "label": "B",
+          "text": "自动学习功能根据标注数据自动设计模型自动调参、自动训练、自动压缩和部署模型"
+        },
+        {
+          "label": "C",
+          "text": "自动学习首先必须到AIGallery中订阅相应模型算法"
+        },
+        {
+          "label": "D",
+          "text": "开发者无需专业的开发基础和编码能力，只需上传数据，通过自动学习界面引导和简单操作即可完成模型训练和部署"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 72,
+      "question": "以下关于ModelBox支持的部署场景的描述，错误的是哪一项?",
+      "options": [
+        {
+          "label": "A",
+          "text": "不支持在线服务部署"
+        },
+        {
+          "label": "B",
+          "text": "可高效利用资源，分布式计算，进行批量推理"
+        },
+        {
+          "label": "C",
+          "text": "可提供软硬一体边缘推理解决方案"
+        },
+        {
+          "label": "D",
+          "text": "支持多样端侧设备"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 73,
+      "question": "以下关于ModelBox支持的部署场景的描述，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "不支持在线服务部署"
+        },
+        {
+          "label": "B",
+          "text": "可高效利用资源，分布式计算，进行批量推理"
+        },
+        {
+          "label": "C",
+          "text": "可提供软硬—体边缘推理解决方案"
+        },
+        {
+          "label": "D",
+          "text": "支持多样端侧设备"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 74,
+      "question": "以下关于边缘计算场景的描述，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "边缘设备普遍特点是用途专业化固定化，低时延"
+        },
+        {
+          "label": "B",
+          "text": "边缘设备功能比较单一，显然可以扩展功能，但不会像云一样普适各种场景用途"
+        },
+        {
+          "label": "C",
+          "text": "目前可见的边缘场景包括：基站，路由器，智能音箱，智能电视，智能家居，智能摄像头，电梯，智能水表，智能电表，生产设备传感器，VR/AR近场景计算节点"
+        },
+        {
+          "label": "D",
+          "text": "云原生模型要用于边缘节点或端侧设备，无需做模型转换、压缩、调优、适配等工作"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 75,
+      "question": "以下关于华为Ascend310芯片的描达，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "采用达芬奇技术架构"
+        },
+        {
+          "label": "B",
+          "text": "支持半精度计算"
+        },
+        {
+          "label": "C",
+          "text": "支持整数精度计算"
+        },
+        {
+          "label": "D",
+          "text": "不支持全高清视频解码"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 76,
+      "question": "以下关于华为Ascend310芯片的描述，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "采用达芬奇技术架构"
+        },
+        {
+          "label": "B",
+          "text": "支持半精度计算"
+        },
+        {
+          "label": "C",
+          "text": "不支持全高清视频解码"
+        },
+        {
+          "label": "D",
+          "text": "半精度算力超越英伟达V100"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 77,
+      "question": "以下关于华为云ModelArts的描述中，哪一项是错误的？",
+      "options": [
+        {
+          "label": "A",
+          "text": "流程数据版本化管理，过程可追溯"
+        },
+        {
+          "label": "B",
+          "text": "提供开箱即用的主流框架开发环境"
+        },
+        {
+          "label": "C",
+          "text": "不支持分布式训练"
+        },
+        {
+          "label": "D",
+          "text": "预置了主流的AI算法"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 78,
+      "question": "以下关于华为云ModelArts的说法，错误的是？",
+      "options": [
+        {
+          "label": "A",
+          "text": "ModelArts能管理全周期AI工作流"
+        },
+        {
+          "label": "B",
+          "text": "ModelArts面向不同经验的AI开发者，提供便捷易用的使用流程"
+        },
+        {
+          "label": "C",
+          "text": "ModelArts支持深度学习和机器学习应用开发"
+        },
+        {
+          "label": "D",
+          "text": "只能在网页端使用ModelArts"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 79,
+      "question": "以下关于人工智能技术落地挑战的描述，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "预测结果稳定可靠"
+        },
+        {
+          "label": "B",
+          "text": "算法存在偏见"
+        },
+        {
+          "label": "C",
+          "text": "复杂业务场景理解难度大"
+        },
+        {
+          "label": "D",
+          "text": "数据隐私及模型隐私需要得到保障"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 80,
+      "question": "以下关于人工智能应用与生产力的描述，请分析哪一项是正确的?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AI技术的发展才刚开始，我们正处于AI技术与应用的局部探索阶段"
+        },
+        {
+          "label": "B",
+          "text": "AI技术日趋完善，应用日渐广泛，但是社会环境还没有为智能技术时代的到来做好准备，因而时常产生碰撞，甚至冲突AI技术已经赢得属于自己的社会环境，处于AI应用与生产力提升的全面快速发展时期"
+        },
+        {
+          "label": "C",
+          "text": "在大模型时代，我们已经迎来AI的黄金发展期，正处于AI应用与生产力高度发展的繁荣期"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 81,
+      "question": "以下哪个华为云服务可以从交通票证和财务发票提取关键信息，整理成格式化的数据?",
+      "options": [
+        {
+          "label": "A",
+          "text": "图片识别"
+        },
+        {
+          "label": "B",
+          "text": "文字识别"
+        },
+        {
+          "label": "C",
+          "text": "自然语言处理"
+        },
+        {
+          "label": "D",
+          "text": "图像搜索"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 82,
+      "question": "以下哪个华为云服务可以从交通票证和财务发票提取关键信息，整理成格式化的数据？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图片识别"
+        },
+        {
+          "label": "B",
+          "text": "文字识别"
+        },
+        {
+          "label": "C",
+          "text": "自然语言处理"
+        },
+        {
+          "label": "D",
+          "text": "图像搜索"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 83,
+      "question": "以下哪个计算机视觉任务，用于解决\"每一个像素属于哪个目标或场景”的问题？",
+      "options": [
+        {
+          "label": "A",
+          "text": "分类"
+        },
+        {
+          "label": "B",
+          "text": "检测"
+        },
+        {
+          "label": "C",
+          "text": "分割"
+        },
+        {
+          "label": "D",
+          "text": "识别"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 84,
+      "question": "以下哪个技术没有用到语音交互的技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "实时字幕"
+        },
+        {
+          "label": "B",
+          "text": "实体抽取"
+        },
+        {
+          "label": "C",
+          "text": "会议记录"
+        },
+        {
+          "label": "D",
+          "text": "电话回访"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 85,
+      "question": "以下哪个技术没有用到语音交互的技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "实时字幕"
+        },
+        {
+          "label": "B",
+          "text": "实体抽取"
+        },
+        {
+          "label": "C",
+          "text": "会议记录"
+        },
+        {
+          "label": "D",
+          "text": "电话回访"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 86,
+      "question": "以下哪个任务不属于计算机视觉任务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "语义理解"
+        },
+        {
+          "label": "B",
+          "text": "视觉追踪"
+        },
+        {
+          "label": "C",
+          "text": "动作识别"
+        },
+        {
+          "label": "D",
+          "text": "图像检索"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 87,
+      "question": "以下哪个实践场景可以用华为云文字识别服务实现？",
+      "options": [
+        {
+          "label": "A",
+          "text": "盗图查询"
+        },
+        {
+          "label": "B",
+          "text": "无人收银台"
+        },
+        {
+          "label": "C",
+          "text": "财务报销"
+        },
+        {
+          "label": "D",
+          "text": "汽车评论情感分析"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 88,
+      "question": "以下哪个因素不会影响到CV应用场景中的AI模型识别率？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像过曝或过暗"
+        },
+        {
+          "label": "B",
+          "text": "图像模糊"
+        },
+        {
+          "label": "C",
+          "text": "背景干扰"
+        },
+        {
+          "label": "D",
+          "text": "图像分辨率过大"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 89,
+      "question": "以下哪个应用场景不属于华为云图像识别服务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "身份证识别"
+        },
+        {
+          "label": "B",
+          "text": "场景分析"
+        },
+        {
+          "label": "C",
+          "text": "智能相册"
+        },
+        {
+          "label": "D",
+          "text": "目标检测"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 90,
+      "question": "以下哪个应用场景不属于华为云图像识别服务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图片审校"
+        },
+        {
+          "label": "B",
+          "text": "场景分析"
+        },
+        {
+          "label": "C",
+          "text": "智能相册"
+        },
+        {
+          "label": "D",
+          "text": "目标检测"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 91,
+      "question": "以下哪个应用场景不属于华为云图像搜索服务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "商品图片搜索"
+        },
+        {
+          "label": "B",
+          "text": "侵权图片搜索"
+        },
+        {
+          "label": "C",
+          "text": "工业零件图查询"
+        },
+        {
+          "label": "D",
+          "text": "安全帽佩戴检测"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 92,
+      "question": "以下哪个应用场景没有用到语音识别技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "车载系统"
+        },
+        {
+          "label": "B",
+          "text": "智能家居"
+        },
+        {
+          "label": "C",
+          "text": "车牌检测"
+        },
+        {
+          "label": "D",
+          "text": "虚拟助理"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 93,
+      "question": "以下哪一款芯片不属于NPU?",
+      "options": [
+        {
+          "label": "A",
+          "text": "英伟达v100GPU"
+        },
+        {
+          "label": "B",
+          "text": "Ascend芯片"
+        },
+        {
+          "label": "C",
+          "text": "寒武纪芯片"
+        },
+        {
+          "label": "D",
+          "text": "TrueNorth"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 94,
+      "question": "以下哪一款芯片不属于华为Ascend芯片？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ascend-Tiny"
+        },
+        {
+          "label": "B",
+          "text": "Ascend-Mini"
+        },
+        {
+          "label": "C",
+          "text": "Ascend-Middle"
+        },
+        {
+          "label": "D",
+          "text": "Ascend-Max"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 95,
+      "question": "以下哪一款芯片不属于华为Ascend芯片？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ascend-Tiny"
+        },
+        {
+          "label": "B",
+          "text": "Ascend-Mini"
+        },
+        {
+          "label": "C",
+          "text": "Ascend-Middle"
+        },
+        {
+          "label": "D",
+          "text": "Ascend-Max"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 96,
+      "question": "以下哪一项不是ModelArts模型仓库提供的功能？",
+      "options": [
+        {
+          "label": "A",
+          "text": "训练模型导入"
+        },
+        {
+          "label": "B",
+          "text": "模型模板导入"
+        },
+        {
+          "label": "C",
+          "text": "自定义镜像导入"
+        },
+        {
+          "label": "D",
+          "text": "模型自动调优"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 97,
+      "question": "以下哪一项不是ModelBox提供的能力？",
+      "options": [
+        {
+          "label": "A",
+          "text": "屏蔽底层软硬件差异"
+        },
+        {
+          "label": "B",
+          "text": "高效的推理运行性能"
+        },
+        {
+          "label": "C",
+          "text": "全场景灵活开发模型"
+        },
+        {
+          "label": "D",
+          "text": "提供海量算力进行AI模型在线训练"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 98,
+      "question": "以下哪一项不是边缘设备的特点？",
+      "options": [
+        {
+          "label": "A",
+          "text": "用途专业化"
+        },
+        {
+          "label": "B",
+          "text": "不需要考虑功耗问题"
+        },
+        {
+          "label": "C",
+          "text": "低时延"
+        },
+        {
+          "label": "D",
+          "text": "功能比较单一"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 99,
+      "question": "以下哪一项不是华为Hilens管理控制台提供的功能？",
+      "options": [
+        {
+          "label": "A",
+          "text": "产品订购"
+        },
+        {
+          "label": "B",
+          "text": "设备管理"
+        },
+        {
+          "label": "C",
+          "text": "技能开发"
+        },
+        {
+          "label": "D",
+          "text": "模型自动调优"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 100,
+      "question": "以下哪一项不是人工智能四要素？",
+      "options": [
+        {
+          "label": "A",
+          "text": "数据"
+        },
+        {
+          "label": "B",
+          "text": "人力"
+        },
+        {
+          "label": "C",
+          "text": "算力"
+        },
+        {
+          "label": "D",
+          "text": "场景"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 101,
+      "question": "以下哪一项不属于ModelArts数据管理功能？",
+      "options": [
+        {
+          "label": "A",
+          "text": "团队标注"
+        },
+        {
+          "label": "B",
+          "text": "数据采集"
+        },
+        {
+          "label": "C",
+          "text": "智能标注"
+        },
+        {
+          "label": "D",
+          "text": "特征工程"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 102,
+      "question": "以下哪一项不属于ModelBox运维安全管理的内容？",
+      "options": [
+        {
+          "label": "A",
+          "text": "远程开发调试"
+        },
+        {
+          "label": "B",
+          "text": "日志管理"
+        },
+        {
+          "label": "C",
+          "text": "监控及统计"
+        },
+        {
+          "label": "D",
+          "text": "部署管理"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 103,
+      "question": "以下哪一项不属于感知智能阶段的成果？",
+      "options": [
+        {
+          "label": "A",
+          "text": "可以识别人脸的摄像头"
+        },
+        {
+          "label": "B",
+          "text": "可以听懂语言的音箱"
+        },
+        {
+          "label": "C",
+          "text": "在任何路况下都能完全独立驾驶的无人驾驶汽车"
+        },
+        {
+          "label": "D",
+          "text": "可识别花卉的APP"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 104,
+      "question": "以下哪一项不属于人工智能技术基础架构层的范畴？",
+      "options": [
+        {
+          "label": "A",
+          "text": "GPU"
+        },
+        {
+          "label": "B",
+          "text": "Ascend芯片"
+        },
+        {
+          "label": "C",
+          "text": "大数据技术"
+        },
+        {
+          "label": "D",
+          "text": "医疗行业AI应用"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 105,
+      "question": "以下哪一项不属于图像质量特征？",
+      "options": [
+        {
+          "label": "A",
+          "text": "饱和度"
+        },
+        {
+          "label": "B",
+          "text": "亮度"
+        },
+        {
+          "label": "C",
+          "text": "模糊度"
+        },
+        {
+          "label": "D",
+          "text": "美观度"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 106,
+      "question": "以下哪一项不属于自然语言处理的应用场景？",
+      "options": [
+        {
+          "label": "A",
+          "text": "文本互译"
+        },
+        {
+          "label": "B",
+          "text": "摘要生成"
+        },
+        {
+          "label": "C",
+          "text": "实体抽取"
+        },
+        {
+          "label": "D",
+          "text": "文字识别"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 107,
+      "question": "以下哪一项是感知智能阶段还不能实现的？",
+      "options": [
+        {
+          "label": "A",
+          "text": "识别语音"
+        },
+        {
+          "label": "B",
+          "text": "识别图片"
+        },
+        {
+          "label": "C",
+          "text": "识别人脸"
+        },
+        {
+          "label": "D",
+          "text": "有自我意识的机器人"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 108,
+      "question": "以下哪一项是华为自研的深度学习开发框架？",
+      "options": [
+        {
+          "label": "A",
+          "text": "TensorFlow"
+        },
+        {
+          "label": "B",
+          "text": "Caffe"
+        },
+        {
+          "label": "C",
+          "text": "MindSpore"
+        },
+        {
+          "label": "D",
+          "text": "PaddlePaddle"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 109,
+      "question": "以下哪一项是目标检测领域常用的精度指标？",
+      "options": [
+        {
+          "label": "A",
+          "text": "WER(WordErrorRate)"
+        },
+        {
+          "label": "B",
+          "text": "CPR(CharacterPrecisionRate)"
+        },
+        {
+          "label": "C",
+          "text": "mAP(meanaverageprecision)"
+        },
+        {
+          "label": "D",
+          "text": "BLEU(BilingualEvaluationunderstudy)"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 110,
+      "question": "以下哪一项是使用HiLensStudio进行技能开发的正确流程？",
+      "options": [
+        {
+          "label": "A",
+          "text": "创建项目-模拟技能输出-代码编辑及调试-安装/发布/管理技能"
+        },
+        {
+          "label": "B",
+          "text": "创建项目_代码编辑及调试-模拟技能输出-安装/发布/管理技能"
+        },
+        {
+          "label": "C",
+          "text": "创项目-代码编辑及调试-安装/发布/管理技能-模拟技能输出"
+        },
+        {
+          "label": "D",
+          "text": "创建项目-模拟技能输出-安装/发布管理技能代码编辑及调试"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 111,
+      "question": "以下哪一项应用不属于自然语言服务中语言理解模块的原子能力？",
+      "options": [
+        {
+          "label": "A",
+          "text": "情感分析"
+        },
+        {
+          "label": "B",
+          "text": "诗歌生成"
+        },
+        {
+          "label": "C",
+          "text": "观点抽取"
+        },
+        {
+          "label": "D",
+          "text": "意图理解"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 112,
+      "question": "以下哪一种图像识别的技术可以助力建筑施工现场，实时监测现场人员是否佩戴安全帽，以降低安全风险？",
+      "options": [
+        {
+          "label": "A",
+          "text": "目标检测"
+        },
+        {
+          "label": "B",
+          "text": "智能相册"
+        },
+        {
+          "label": "C",
+          "text": "场景分析"
+        },
+        {
+          "label": "D",
+          "text": "合规审核"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 113,
+      "question": "有声阅读属于华为云哪个API服务的应用场景？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像搜索"
+        },
+        {
+          "label": "B",
+          "text": "文字识别"
+        },
+        {
+          "label": "C",
+          "text": "语音交互"
+        },
+        {
+          "label": "D",
+          "text": "内容审核"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 114,
+      "question": "有声阅读属于华为云哪个API服务的应用场景？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像搜索"
+        },
+        {
+          "label": "B",
+          "text": "文字识别"
+        },
+        {
+          "label": "C",
+          "text": "语音交互"
+        },
+        {
+          "label": "D",
+          "text": "图像识别"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 115,
+      "question": "有一种数据采集方式可以将已经部署在生产环境中的AI应用所产生的实时数据，反馈回到数据采集和模型训练环节进行再次分析和处理，不断优化A模型，提高模型的准确性和适应性，例如AI应用上线后，在合法合规的前提下，将业务后台采集真实的应用数据用于模型优化。上述数据采集方式属于以下哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "冷启动数据采集"
+        },
+        {
+          "label": "B",
+          "text": "热启动数据采集"
+        },
+        {
+          "label": "C",
+          "text": "线上数据回流"
+        },
+        {
+          "label": "D",
+          "text": "在线数据采集"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 116,
+      "question": "语言理解和语言生成属于人工智能的哪个阶段？",
+      "options": [
+        {
+          "label": "A",
+          "text": "认知智能"
+        },
+        {
+          "label": "B",
+          "text": "感知智能"
+        },
+        {
+          "label": "C",
+          "text": "运算智能"
+        },
+        {
+          "label": "D",
+          "text": "计算智能"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 117,
+      "question": "语音交互场景主要包括语音理解和语音合成，以下哪一项应用场景没有用到语音合成技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "有声阅读"
+        },
+        {
+          "label": "B",
+          "text": "电话回访"
+        },
+        {
+          "label": "C",
+          "text": "语音导航"
+        },
+        {
+          "label": "D",
+          "text": "会议记录"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 118,
+      "question": "在AI开发阶段，ModelArts致力于提升AI开发体验，降低开发门槛。AI应用开发时，用户想要在家远程控制公司电脑进行AI开发工作；希望提供云上开发环境，包含AI计算资源，云上存储，预置AI引擎；并且希望运行环境可自定义，将开发环境直接保存成为镜像，供训练、推理使用。关于以上用户需求当前ModelArts提供的哪个工具可以满足？",
+      "options": [
+        {
+          "label": "A",
+          "text": "ModelArtsNotebook"
+        },
+        {
+          "label": "B",
+          "text": "ModelArtsIDE"
+        },
+        {
+          "label": "C",
+          "text": "VSCode"
+        },
+        {
+          "label": "D",
+          "text": "PyCharm"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 119,
+      "question": "在ModelArts完成AI应用的创建后，可将其部署为边缘服务，以下关于边缘服务的描述，错误的是哪一项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "边缘服务与智能边缘平台IEF没有关系"
+        },
+        {
+          "label": "B",
+          "text": "支持华为AscendAl芯片"
+        },
+        {
+          "label": "C",
+          "text": "支持华为HiLens,SDC,CloudLink等设备"
+        },
+        {
+          "label": "D",
+          "text": "部署前需要在智能边缘平台上创建边缘节点"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 120,
+      "question": "在海量重复场景中，AI助九行业升级所期望达到的效果是？",
+      "options": [
+        {
+          "label": "A",
+          "text": "效率提升"
+        },
+        {
+          "label": "B",
+          "text": "专业传承"
+        },
+        {
+          "label": "C",
+          "text": "突破极限"
+        },
+        {
+          "label": "D",
+          "text": "降大增效"
+        }
+      ],
+      "answer": "A",
+      "points": 2
+    },
+    {
+      "id": 121,
+      "question": "在计算机视觉处理中，往往会面临诸多的挑战，比如同一个物体在图像中可能占比超过80%，也可能小于10%，这属于以下哪一项计算机视觉面临的挑战？",
+      "options": [
+        {
+          "label": "A",
+          "text": "光照变化"
+        },
+        {
+          "label": "B",
+          "text": "尺度变化"
+        },
+        {
+          "label": "C",
+          "text": "遮挡"
+        },
+        {
+          "label": "D",
+          "text": "形变"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 122,
+      "question": "在建筑工地上进行生产时，佩安全帽是基本安全红线。可以在建筑工地园区中，布置相应摄像头，然后运用计算机视觉技术时刻监控工人是否佩戴安全帽。以上场景主要使用了以下哪一项计算机视觉的技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像检索"
+        },
+        {
+          "label": "B",
+          "text": "图像分类"
+        },
+        {
+          "label": "C",
+          "text": "实例分割"
+        },
+        {
+          "label": "D",
+          "text": "物体检测"
+        }
+      ],
+      "answer": "D",
+      "points": 2
+    },
+    {
+      "id": 123,
+      "question": "在开发一个信用卡欺诈检测的模型时，样本分为欺诈性交易样本和非欺诈性交易样本，即使非欺诈性交易样本不是目标事件，开发者也会基于非欺诈性交易样本分析模型的特征因子，牵引该信用卡欺诈模型的优化方向。以上描述中的非欺诈性交易样本属于以下哪一种样",
+      "options": [
+        {
+          "label": "A",
+          "text": "本类型？"
+        },
+        {
+          "label": "B",
+          "text": "样本数据"
+        },
+        {
+          "label": "C",
+          "text": "负向样本"
+        },
+        {
+          "label": "D",
+          "text": "正向样本"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 124,
+      "question": "在现代工作的快节奏下，上下班途中通过听有声书籍进行阅读，已经受到大部分年轻人的青睐。您是知名小说网站的产品经理，为了能够基于已有的小说作品，快速及时地推出其有声阅读版本，可以考虑使用以下哪一项华为云API服务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "语音交互-实时语音转写"
+        },
+        {
+          "label": "B",
+          "text": "语音交互-录音文件识别"
+        },
+        {
+          "label": "C",
+          "text": "语音交互-语音合成"
+        },
+        {
+          "label": "D",
+          "text": "语音交互-—句话识别"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 126,
+      "question": "政治敏感人物识别属于华为云内容审核的哪个应用场景？",
+      "options": [
+        {
+          "label": "A",
+          "text": "音频审核"
+        },
+        {
+          "label": "B",
+          "text": "视频审核"
+        },
+        {
+          "label": "C",
+          "text": "图片审核"
+        },
+        {
+          "label": "D",
+          "text": "文本审核"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 127,
+      "question": "智能手机可以自动将相册中照片按照人物、经典等进行归类，让相册中的照片不再杂乱无章，方便查找。以上场景使用了以下哪一项计",
+      "options": [
+        {
+          "label": "A",
+          "text": "算机视觉的技术？"
+        },
+        {
+          "label": "B",
+          "text": "图像检索"
+        },
+        {
+          "label": "C",
+          "text": "图像分类"
+        },
+        {
+          "label": "D",
+          "text": "实例分割"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 128,
+      "question": "中文自然语言处理常常面临歧义的挑战，比如\"你这个人太不够意思，我都不知道你是什么意思，如果你明白他的意思，就该意思意",
+      "options": [
+        {
+          "label": "A",
+          "text": "思\"，同一个\"意思\"，具有不同含义。该场景反映了中文自然语言处理中的哪一项难点？"
+        },
+        {
+          "label": "B",
+          "text": "句法歧义"
+        },
+        {
+          "label": "C",
+          "text": "语义歧义"
+        },
+        {
+          "label": "D",
+          "text": "词法歧义"
+        }
+      ],
+      "answer": "B",
+      "points": 2
+    },
+    {
+      "id": 129,
+      "question": "自动驾驶已经成为汽车未来发展的主要方向，而计算机视觉是实现自动驾驶的核心技术之一。通过计算机视觉技术对车身摄像头采集的图像进行处理，可以在像素级颗粒度上对行人，车辆，道路，交通指示灯等物体进行识别。以上场景主要用了以下哪一项计算机视觉技术?",
+      "options": [
+        {
+          "label": "A",
+          "text": "超分辨重建"
+        },
+        {
+          "label": "B",
+          "text": "图像修复"
+        },
+        {
+          "label": "C",
+          "text": "物体检测"
+        },
+        {
+          "label": "D",
+          "text": "图像分割"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    },
+    {
+      "id": 130,
+      "question": "自然语言处理技术可分为基础算法语言理解语言生成三大领域，以下哪一项不属于语言生成领域？",
+      "options": [
+        {
+          "label": "A",
+          "text": "文本摘要"
+        },
+        {
+          "label": "B",
+          "text": "机器翻译"
+        },
+        {
+          "label": "C",
+          "text": "文本情感分类"
+        },
+        {
+          "label": "D",
+          "text": "文本生成"
+        }
+      ],
+      "answer": "C",
+      "points": 2
+    }
+  ],
+  "multiple_choice": [
+    {
+      "id": 1,
+      "question": "测试任务采用分层结构设计，将AI测试任务分为多层架构，除了应用层、算法层，还包含以下哪几层?",
+      "options": [
+        {
+          "label": "A",
+          "text": "框架层"
+        },
+        {
+          "label": "B",
+          "text": "算子层"
+        },
+        {
+          "label": "C",
+          "text": "芯片层"
+        },
+        {
+          "label": "D",
+          "text": "调度层"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 2,
+      "question": "AIGallery提供了模型、数据集、AI应用等AI数字资产的共享，为高校科研机构、AI应用开发商、解决方案集成商、企业级/个人开发者等群体，提供安全、开放的共享及交易环节，加速AI资产的开发与落地，保障AI开发生态链上各参与方高效地实现各自的商业价值。以下关于AlGallery模块的资产描述正确的是哪几项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "模型：共享用户本地上传的模型，以及从ModelArts发布到AlGallery的算法、workflow和AI应用"
+        },
+        {
+          "label": "B",
+          "text": "数据集：共享用户本地上传的数据集，以及从ModelArts发布到AlGallery的数据集"
+        },
+        {
+          "label": "C",
+          "text": "模型订阅：获取AI资产的使用配额和使用权，支持在配额定义的约束下，无限地使用AI资产"
+        },
+        {
+          "label": "D",
+          "text": "AI体验：模型部署成AI应用，共享使用"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 3,
+      "question": "AI测试分成多个步骤逐一进行，其测试流程包含以下哪几个步骤？",
+      "options": [
+        {
+          "label": "A",
+          "text": "场景分析"
+        },
+        {
+          "label": "B",
+          "text": "特征因子分析"
+        },
+        {
+          "label": "C",
+          "text": "数据构建与评测指标"
+        },
+        {
+          "label": "D",
+          "text": "自动化方案"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 4,
+      "question": "AI测试任务采用分层结构设计，将AI测试任务分为多层架构，除了应用层、算法层，还包含以下哪几层？",
+      "options": [
+        {
+          "label": "A",
+          "text": "框架层"
+        },
+        {
+          "label": "B",
+          "text": "算子层"
+        },
+        {
+          "label": "C",
+          "text": "芯片层"
+        },
+        {
+          "label": "D",
+          "text": "调度层"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 5,
+      "question": "AI测试通常根据数据和工具链将不同测试层划分为多个测试模块，从而更好地进行测试和验证。AI测试分为以下哪几个模块?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AI计算平台测试"
+        },
+        {
+          "label": "B",
+          "text": "AI计算模型测试"
+        },
+        {
+          "label": "C",
+          "text": "AI应用测试"
+        },
+        {
+          "label": "D",
+          "text": "AI模型测试"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 6,
+      "question": "AI测试通常根据数据和工具链将不同测试层划分为多个测试模块，从而更好地进行测试和验证。AI测试分为以下哪几个模块？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Al计算平台测试"
+        },
+        {
+          "label": "B",
+          "text": "Al计算模型测试"
+        },
+        {
+          "label": "C",
+          "text": "AI应用测试"
+        },
+        {
+          "label": "D",
+          "text": "AI横型测试"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 7,
+      "question": "AI落地需要考虑哪些方面的内容？",
+      "options": [
+        {
+          "label": "A",
+          "text": "模型可解释性和安全"
+        },
+        {
+          "label": "B",
+          "text": "模型无偏见"
+        },
+        {
+          "label": "C",
+          "text": "模型压缩和小型化"
+        },
+        {
+          "label": "D",
+          "text": "模型具备定的泛化性能"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 8,
+      "question": "AI模型的评估指标根据不同的任务和应用场景而有所差异，评测指标一般分为精度指标和性能指标两大类。精度指标是衡量模型预测准确性的评估指标，它表示模型在所有预测样本中的正确率。在不同的任务和领域中会采用不同的精度指标，以下哪几项是图像分类中常用的精度指标？",
+      "options": [
+        {
+          "label": "A",
+          "text": "准确率"
+        },
+        {
+          "label": "B",
+          "text": "CPR"
+        },
+        {
+          "label": "C",
+          "text": "P-R曲线"
+        },
+        {
+          "label": "D",
+          "text": "混淆矩阵"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 9,
+      "question": "AI应用开发的需求分析环节需要做以下哪些分析工作？",
+      "options": [
+        {
+          "label": "A",
+          "text": "需求背景"
+        },
+        {
+          "label": "B",
+          "text": "需求价值"
+        },
+        {
+          "label": "C",
+          "text": "需求描述"
+        },
+        {
+          "label": "D",
+          "text": "问题抽象"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 10,
+      "question": "AI应用开发需求分析主要包含:需求背景、需求价值、需求描述、问题抽象、可行性分析等步骤。以下哪几项属于AI应用开发需求分析的可行性分析?",
+      "options": [
+        {
+          "label": "A",
+          "text": "该应用开发是否有数据"
+        },
+        {
+          "label": "B",
+          "text": "该应用开发的业务要求有没有歧义"
+        },
+        {
+          "label": "C",
+          "text": "该应用开发在业界是否有对应的AI算法"
+        },
+        {
+          "label": "D",
+          "text": "该应用开发所需的成本是否合理"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 11,
+      "question": "AI应用开发需求分析主要包含：需求背景、需求价值、需求描述、问题抽象、可行性分析等步骤。以下哪几项属于AI应用开发需求分析的可行性分析？",
+      "options": [
+        {
+          "label": "A",
+          "text": "该应用开发是否有数据"
+        },
+        {
+          "label": "B",
+          "text": "该应用开发的业务要求有没有歧义"
+        },
+        {
+          "label": "C",
+          "text": "该应用开发在业界是否有对应的AI算法"
+        },
+        {
+          "label": "D",
+          "text": "该应用开发所需的成本是否合理\""
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 12,
+      "question": "Al系统可以分为芯片层，调度层、算子层、框架层、算法层和应用层，针对不同层均有对应的测试任务，那么AI测试任务可以分为以下哪几类？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Al成本测试"
+        },
+        {
+          "label": "B",
+          "text": "Al计算平台测试"
+        },
+        {
+          "label": "C",
+          "text": "Al应用测试"
+        },
+        {
+          "label": "D",
+          "text": "Al安全测试"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 13,
+      "question": "Al助力行业开级的场景包括以下哪几项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "海量重复场景"
+        },
+        {
+          "label": "B",
+          "text": "专家经验场景"
+        },
+        {
+          "label": "C",
+          "text": "多域办同场景"
+        },
+        {
+          "label": "D",
+          "text": "端边云协同场景"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 14,
+      "question": "ModeArts提供的自动学习是帮助人们实现AI应用的低门槛、高灵活、零代码的定制化模型开发工具。开发者无需专业的开发基础和编码能力，只需上传数据，通过自动学习界面引导和简单操作即可完成模型训练和部署。自动学习开发方式可以提供以下哪些能力?",
+      "options": [
+        {
+          "label": "A",
+          "text": "自动设计模型"
+        },
+        {
+          "label": "B",
+          "text": "白动调参"
+        },
+        {
+          "label": "C",
+          "text": "自动训练"
+        },
+        {
+          "label": "D",
+          "text": "参数自动保存"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 15,
+      "question": "ModelArts是面向AI开发者的一站式开发平台，它能够提供以下哪些能力?",
+      "options": [
+        {
+          "label": "A",
+          "text": "海量数据预处理"
+        },
+        {
+          "label": "B",
+          "text": "半自动化标注"
+        },
+        {
+          "label": "C",
+          "text": "端-边-云模型按需部署"
+        },
+        {
+          "label": "D",
+          "text": "全周期AI工作流管理"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 16,
+      "question": "ModelArts提供了以下哪些功能?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A、自动学习"
+        },
+        {
+          "label": "B",
+          "text": "B、CodeLab"
+        },
+        {
+          "label": "C",
+          "text": "C、数据管理"
+        },
+        {
+          "label": "D",
+          "text": "D、在线服务部署"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 17,
+      "question": "ModelArts支持通过本地IDE环境远程连按到Notebook中。ModelArts支持以下哪些本地IDE连技云上Notebook?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Spyder"
+        },
+        {
+          "label": "B",
+          "text": "Eclipse"
+        },
+        {
+          "label": "C",
+          "text": "PyCharm"
+        },
+        {
+          "label": "D",
+          "text": "VSCode"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 18,
+      "question": "ModelArts支持以下哪些模型训练方式？",
+      "options": [
+        {
+          "label": "A",
+          "text": "弹性训练"
+        },
+        {
+          "label": "B",
+          "text": "自动搜索"
+        },
+        {
+          "label": "C",
+          "text": "在线训练"
+        },
+        {
+          "label": "D",
+          "text": "自动学习"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 19,
+      "question": "ModelArts自动学习根据标注数据自动设计模型、自动调参、自动训练、自动压缩和部署模型，当前ModelArts自动学习支持哪些模型的定制化开发？",
+      "options": [
+        {
+          "label": "A",
+          "text": "A、文本分类"
+        },
+        {
+          "label": "B",
+          "text": "B、物体检测"
+        },
+        {
+          "label": "C",
+          "text": "C、声音分类"
+        },
+        {
+          "label": "D",
+          "text": "D、大模型"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 20,
+      "question": "ModelArts自动学习支持创建以下哪几种类型的项目？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像分类"
+        },
+        {
+          "label": "B",
+          "text": "物体检测"
+        },
+        {
+          "label": "C",
+          "text": "文本分类"
+        },
+        {
+          "label": "D",
+          "text": "声音分类"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 21,
+      "question": "ModelBox适配层包含以下哪几项?",
+      "options": [
+        {
+          "label": "A",
+          "text": "硬件适配层"
+        },
+        {
+          "label": "B",
+          "text": "系统适配层"
+        },
+        {
+          "label": "C",
+          "text": "推理框架适配层"
+        },
+        {
+          "label": "D",
+          "text": "网络适配层"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 22,
+      "question": "构建数据集流程主要包括以下哪几项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "数据采集"
+        },
+        {
+          "label": "B",
+          "text": "数据清洗"
+        },
+        {
+          "label": "C",
+          "text": "数据标注"
+        },
+        {
+          "label": "D",
+          "text": "特征工程"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 23,
+      "question": "华为HiLens服务多模态技能支持以下哪些数据的处理？",
+      "options": [
+        {
+          "label": "A",
+          "text": "A、视频"
+        },
+        {
+          "label": "B",
+          "text": "B、图像"
+        },
+        {
+          "label": "C",
+          "text": "C、语音"
+        },
+        {
+          "label": "D",
+          "text": "D、红外"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 24,
+      "question": "华为Hilens管理控制台技能开发模块提供了以下哪几项功能？",
+      "options": [
+        {
+          "label": "A",
+          "text": "技能管理"
+        },
+        {
+          "label": "B",
+          "text": "HilensStudio"
+        },
+        {
+          "label": "C",
+          "text": "模型管理"
+        },
+        {
+          "label": "D",
+          "text": "技能模板"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 25,
+      "question": "华为云EI-图像搜索API服务的调用流程包含以下哪几个环节？",
+      "options": [
+        {
+          "label": "A",
+          "text": "登录华为云"
+        },
+        {
+          "label": "B",
+          "text": "开通API服务"
+        },
+        {
+          "label": "C",
+          "text": "用户鉴杈"
+        },
+        {
+          "label": "D",
+          "text": "获取图像搜索结果"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 26,
+      "question": "华为云OCR文字识别服务包含以下哪些应用场景?",
+      "options": [
+        {
+          "label": "A",
+          "text": "通用类OCR"
+        },
+        {
+          "label": "B",
+          "text": "票据类OCR"
+        },
+        {
+          "label": "C",
+          "text": "证件类OCR"
+        },
+        {
+          "label": "D",
+          "text": "行业类OCR"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 27,
+      "question": "华为云智能财务识别可支持以下哪些发票类型？",
+      "options": [
+        {
+          "label": "A",
+          "text": "增值税发票"
+        },
+        {
+          "label": "B",
+          "text": "机动车销售发票"
+        },
+        {
+          "label": "C",
+          "text": "火车票"
+        },
+        {
+          "label": "D",
+          "text": "出租车发票"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 28,
+      "question": "计算机视觉,自然语言处理,语音交互在应用中都面临着各种挑战,以下哪几项属于自然语言处理在应用中面临的挑战?",
+      "options": [
+        {
+          "label": "A",
+          "text": "遮挡"
+        },
+        {
+          "label": "B",
+          "text": "上下文语境"
+        },
+        {
+          "label": "C",
+          "text": "结构歧义"
+        },
+        {
+          "label": "D",
+          "text": "噪声影响"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 29,
+      "question": "计算机视觉，自然语言处理，语音交互在应用中都面临看各种挑战，以下哪几项属于计算机视觉在应用中面临的挑战？",
+      "options": [
+        {
+          "label": "A",
+          "text": "光照变化"
+        },
+        {
+          "label": "B",
+          "text": "运动模糊"
+        },
+        {
+          "label": "C",
+          "text": "结构歧义"
+        },
+        {
+          "label": "D",
+          "text": "噪声影响"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 30,
+      "question": "计算机视觉，自然语言处理，语音交互在应用中都面临看各种挑战，以下哪几项属于语音交互在应用中面临的挑战？",
+      "options": [
+        {
+          "label": "A",
+          "text": "遮挡"
+        },
+        {
+          "label": "B",
+          "text": "句法歧义"
+        },
+        {
+          "label": "C",
+          "text": "噪声影响"
+        },
+        {
+          "label": "D",
+          "text": "音源定位"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 31,
+      "question": "计算机视觉，自然语言处理，语音交互在应用中都面临着各种挑战，以下哪几项属于自然语言处理在应用中面临的挑战？",
+      "options": [
+        {
+          "label": "A",
+          "text": "遮挡"
+        },
+        {
+          "label": "B",
+          "text": "上下文语境"
+        },
+        {
+          "label": "C",
+          "text": "结构歧义"
+        },
+        {
+          "label": "D",
+          "text": "噪声影响"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 32,
+      "question": "计算机视觉任务面临的挑战有以下哪几项?",
+      "options": [
+        {
+          "label": "A",
+          "text": "低分辨率"
+        },
+        {
+          "label": "B",
+          "text": "背景干扰"
+        },
+        {
+          "label": "C",
+          "text": "光照变化"
+        },
+        {
+          "label": "D",
+          "text": "尺度变化"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 33,
+      "question": "可以通过以下哪几种方式来调用华为云EI的API？",
+      "options": [
+        {
+          "label": "A",
+          "text": "APIExplorer"
+        },
+        {
+          "label": "B",
+          "text": "PythonSDK"
+        },
+        {
+          "label": "C",
+          "text": "JavaSDK"
+        },
+        {
+          "label": "D",
+          "text": "Postman"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 34,
+      "question": "模型训练过程中需要大量已标汪的数据，因此在模型训练之前需要进行数据标注作业。ModelArts为用户提供了以下哪几项标注数据的能力？",
+      "options": [
+        {
+          "label": "A",
+          "text": "交互式标注"
+        },
+        {
+          "label": "B",
+          "text": "智能标注"
+        },
+        {
+          "label": "C",
+          "text": "团队标注"
+        },
+        {
+          "label": "D",
+          "text": "主动标注"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 35,
+      "question": "目前常用的神经网络结构分为以下几种？",
+      "options": [
+        {
+          "label": "A",
+          "text": "A、前馈网络"
+        },
+        {
+          "label": "B",
+          "text": "B、反馈网络"
+        },
+        {
+          "label": "C",
+          "text": "C、图网络"
+        },
+        {
+          "label": "D",
+          "text": "D、二叉树结构"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 36,
+      "question": "评测指标中的性能指标主要指模型运行速度相关指标。在实际生产环境中，因为硬件设备性能会影响模型运行速度，需要通过性能指标加以评估。以下哪几项是常用的性能指标?",
+      "options": [
+        {
+          "label": "A",
+          "text": "FPS，每秒能处理的图片数"
+        },
+        {
+          "label": "B",
+          "text": "ROM，硬盘或固态硬盘的存储容量"
+        },
+        {
+          "label": "C",
+          "text": "QPS，衡量AI应用API每秒能响应的请求数"
+        },
+        {
+          "label": "D",
+          "text": "FLOPS，模型所需的浮点数处理次数"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 37,
+      "question": "请分析以下哪些场景中可能会涉及到语音处理的技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "某车企为了提升旗下车型的竞争力，决定引入某品牌的智能车载系统"
+        },
+        {
+          "label": "B",
+          "text": "小华为了提升居住体验决定在新家中引入某品牌的智能家居系统"
+        },
+        {
+          "label": "C",
+          "text": "小强新买的手机可以使用声音代替指纹进行解锁"
+        },
+        {
+          "label": "D",
+          "text": "某医院新上线了一款APP可以充当虚拟助理与病人沟通并提供专业医疗建议"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 38,
+      "question": "请分析以下哪些选项属于AI的应用领域？",
+      "options": [
+        {
+          "label": "A",
+          "text": "小明打开购物网站后接收到了感兴趣的商品的推送"
+        },
+        {
+          "label": "B",
+          "text": "小华所在小区新增了通过人脸打开门禁的系统"
+        },
+        {
+          "label": "C",
+          "text": "小强新买的汽车可以在地下车库自动寻找停车位"
+        },
+        {
+          "label": "D",
+          "text": "作为文字工作者的小红在大模型辅助下快速写了一篇推文"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 39,
+      "question": "请分析以下哪些选项属于计算机视觉的应用场景？",
+      "options": [
+        {
+          "label": "A",
+          "text": "一幅包含多种物品的图像，我们检测到其中的一把“椅子”，并指明其像索级边界"
+        },
+        {
+          "label": "B",
+          "text": "在交通执法中，对闯红灯的违章车辆进行检测，并提取其车牌号"
+        },
+        {
+          "label": "C",
+          "text": "在刑侦场景中，对监控中的犯罪分子进行识别并跟踪其活动路线"
+        },
+        {
+          "label": "D",
+          "text": "某酒店的智能房间可以通过对话控制灯光的开闭"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 40,
+      "question": "人工智能技术在零售领域可以实现哪些功能？",
+      "options": [
+        {
+          "label": "A",
+          "text": "制定最优定价策略"
+        },
+        {
+          "label": "B",
+          "text": "门店智能选址"
+        },
+        {
+          "label": "C",
+          "text": "商品摆放优化"
+        },
+        {
+          "label": "D",
+          "text": "客流分析"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 41,
+      "question": "人工智能技术在零售领域可以实现哪些功能？",
+      "options": [
+        {
+          "label": "A",
+          "text": "制定最优定价策略"
+        },
+        {
+          "label": "B",
+          "text": "门店智能选址"
+        },
+        {
+          "label": "C",
+          "text": "商品摆放优化"
+        },
+        {
+          "label": "D",
+          "text": "消费者行为分析"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 42,
+      "question": "人工智能三阶段主要包含以下哪几项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "计算智能"
+        },
+        {
+          "label": "B",
+          "text": "感知智能"
+        },
+        {
+          "label": "C",
+          "text": "全面智能"
+        },
+        {
+          "label": "D",
+          "text": "认知智能"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 43,
+      "question": "使用ModelArts自动学习服务主要包含以下哪几步？",
+      "options": [
+        {
+          "label": "A",
+          "text": "上传并标汪数据"
+        },
+        {
+          "label": "B",
+          "text": "训练模型"
+        },
+        {
+          "label": "C",
+          "text": "验证并发布模型"
+        },
+        {
+          "label": "D",
+          "text": "模型调优"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 44,
+      "question": "首次使用华为云HiLens控制台时，需要完成以下哪几项相关依赖服务的授权？",
+      "options": [
+        {
+          "label": "A",
+          "text": "弹性云服务器ECS"
+        },
+        {
+          "label": "B",
+          "text": "ModeArts平台"
+        },
+        {
+          "label": "C",
+          "text": "对象存储服务OBS"
+        },
+        {
+          "label": "D",
+          "text": "虛拟私有云VPC"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 45,
+      "question": "数据给人工智能落地带来的挑战包括以下哪几项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "数据获取难"
+        },
+        {
+          "label": "B",
+          "text": "数据标注成本高"
+        },
+        {
+          "label": "C",
+          "text": "多源异构数据融合难"
+        },
+        {
+          "label": "D",
+          "text": "数据安全难以保障"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 46,
+      "question": "通过图像识别JavaSDK来使用图像标签服务时，可以采用withUrl方法配置图像信息。图片的URL路径支持以下哪几种方式？",
+      "options": [
+        {
+          "label": "A",
+          "text": "本地图片URL"
+        },
+        {
+          "label": "B",
+          "text": "公网HTTPURL"
+        },
+        {
+          "label": "C",
+          "text": "公网HTTPSURL"
+        },
+        {
+          "label": "D",
+          "text": "华为OBS提供的URL"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 47,
+      "question": "图像搜秦技术的应用包括以下哪几项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "相似图片搜索"
+        },
+        {
+          "label": "B",
+          "text": "工业零件搜索"
+        },
+        {
+          "label": "C",
+          "text": "建筑设计搜索"
+        },
+        {
+          "label": "D",
+          "text": "盗版图片查询"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 48,
+      "question": "文字识别服务流程包括包括以下哪几项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图片输入"
+        },
+        {
+          "label": "B",
+          "text": "结构化信息审核"
+        },
+        {
+          "label": "C",
+          "text": "结构化信息提取"
+        },
+        {
+          "label": "D",
+          "text": "文字定位"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 49,
+      "question": "以下对于人工智能发展第三次热潮的描述，正确的有哪几项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "物联网的发展，使得数据获取手段越来越丰富，数据量指数级增长"
+        },
+        {
+          "label": "B",
+          "text": "在传统深度学习CNN/RNN系列模型之后，强化学习、对抗网络算法模型不断涌现"
+        },
+        {
+          "label": "C",
+          "text": "AI芯片市场细化，推理与训练，云侧与端侧分离，性能持续提升"
+        },
+        {
+          "label": "D",
+          "text": "AI算法己全面超越人类"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 50,
+      "question": "以下关于MindSpore的描述，哪些选项是正确的?",
+      "options": [
+        {
+          "label": "A",
+          "text": "模型训练、模型评估、模型部署全流程安全可信"
+        },
+        {
+          "label": "B",
+          "text": "主流场景模型全覆盖，C++原生表达，动静态图统一"
+        },
+        {
+          "label": "C",
+          "text": "支持全场景部署，模型跨平台免转换"
+        },
+        {
+          "label": "D",
+          "text": "AI融合计算，科学计算新范式，性能倍级提升"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 51,
+      "question": "以下关于华为盘古大模型的描述，正确的有哪几项?",
+      "options": [
+        {
+          "label": "A",
+          "text": "它使AI开发从传统的作坊式开发上升为工业式开发"
+        },
+        {
+          "label": "B",
+          "text": "可以实现一个AI大模型在众多场景通用、泛化和规化复制"
+        },
+        {
+          "label": "C",
+          "text": "能减小模型对数据标注的依赖"
+        },
+        {
+          "label": "D",
+          "text": "对AI工业化开发并没有很大的效率提升"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 52,
+      "question": "以下关于华为盘古大模型的描述，正确的有哪几项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "它使Al开发从传统的作坊式开发上开为工业式开发"
+        },
+        {
+          "label": "B",
+          "text": "可以实现一个Al大模型在众多场景通用、泛化和规模化复制"
+        },
+        {
+          "label": "C",
+          "text": "能减小模型对数据标注的依赖"
+        },
+        {
+          "label": "D",
+          "text": "对Al工业化开发并没有很大的效率提升"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 53,
+      "question": "以下哪几项是ModelArts囊括的Al落地的核心技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "多模态知识表征"
+        },
+        {
+          "label": "B",
+          "text": "知识图谱"
+        },
+        {
+          "label": "C",
+          "text": "模型压缩化"
+        },
+        {
+          "label": "D",
+          "text": "在线学习"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 54,
+      "question": "以下哪几项是ModelArts支持的数据处理操作?",
+      "options": [
+        {
+          "label": "A",
+          "text": "数据校验"
+        },
+        {
+          "label": "B",
+          "text": "数据清洗"
+        },
+        {
+          "label": "C",
+          "text": "数据选择"
+        },
+        {
+          "label": "D",
+          "text": "数据增强"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 55,
+      "question": "以下哪几项是ModelBox支持的操作系统?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Euler"
+        },
+        {
+          "label": "B",
+          "text": "CentO5"
+        },
+        {
+          "label": "C",
+          "text": "HarmonyOS"
+        },
+        {
+          "label": "D",
+          "text": "Ubuntu"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 56,
+      "question": "以下哪几项是ModelBox支持的硬件芯片?",
+      "options": [
+        {
+          "label": "A",
+          "text": "x86"
+        },
+        {
+          "label": "B",
+          "text": "GPU"
+        },
+        {
+          "label": "C",
+          "text": "Ascend"
+        },
+        {
+          "label": "D",
+          "text": "Hi35XX"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 57,
+      "question": "以下哪几项是边缘模型优化可以采用的技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "选择更合适的优化器"
+        },
+        {
+          "label": "B",
+          "text": "网络蒸馏"
+        },
+        {
+          "label": "C",
+          "text": "模型剪枝"
+        },
+        {
+          "label": "D",
+          "text": "模型量化"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 58,
+      "question": "以下哪几项是常见的深度学习框架？",
+      "options": [
+        {
+          "label": "A",
+          "text": "MindSpore"
+        },
+        {
+          "label": "B",
+          "text": "TensorFlow"
+        },
+        {
+          "label": "C",
+          "text": "Pytorch"
+        },
+        {
+          "label": "D",
+          "text": "Caffe"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 59,
+      "question": "以下哪几项是端边云协同AI的优势?",
+      "options": [
+        {
+          "label": "A",
+          "text": "推理运行更高效"
+        },
+        {
+          "label": "B",
+          "text": "隐私保护更安全"
+        },
+        {
+          "label": "C",
+          "text": "云侧开发端侧部罢，更便捷"
+        },
+        {
+          "label": "D",
+          "text": "端侧硬件生态更丰富"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 60,
+      "question": "以下哪几项是端到端AI应用开发所面临的挑战?",
+      "options": [
+        {
+          "label": "A",
+          "text": "开发环境搭建复杂"
+        },
+        {
+          "label": "B",
+          "text": "开发人员入门门槛低"
+        },
+        {
+          "label": "C",
+          "text": "设备众多，难以适配"
+        },
+        {
+          "label": "D",
+          "text": "端到端验证需要硬件费用"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 61,
+      "question": "以下哪几项是华为Hilens服务的优势？",
+      "options": [
+        {
+          "label": "A",
+          "text": "端云协同推理"
+        },
+        {
+          "label": "B",
+          "text": "统一技能开发平台"
+        },
+        {
+          "label": "C",
+          "text": "跨平台设计"
+        },
+        {
+          "label": "D",
+          "text": "丰富的技能市场"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 62,
+      "question": "以下哪几项是华为云EI提供的智能体方案？",
+      "options": [
+        {
+          "label": "A",
+          "text": "城市智能体"
+        },
+        {
+          "label": "B",
+          "text": "医疗智能体"
+        },
+        {
+          "label": "C",
+          "text": "工业智能体"
+        },
+        {
+          "label": "D",
+          "text": "交通智能体"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 63,
+      "question": "以下哪几项是华为云提供的通用APIS？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像识别服务"
+        },
+        {
+          "label": "B",
+          "text": "内容审核服务"
+        },
+        {
+          "label": "C",
+          "text": "文字识别服务"
+        },
+        {
+          "label": "D",
+          "text": "语音交互服务"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 64,
+      "question": "以下哪几项是计算机视觉典型的应用场景？",
+      "options": [
+        {
+          "label": "A",
+          "text": "语义分割"
+        },
+        {
+          "label": "B",
+          "text": "图像搜索"
+        },
+        {
+          "label": "C",
+          "text": "车辆检测"
+        },
+        {
+          "label": "D",
+          "text": "对话聊天"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 65,
+      "question": "以下哪几项是模型压缩后的好处？",
+      "options": [
+        {
+          "label": "A",
+          "text": "模型文件更小"
+        },
+        {
+          "label": "B",
+          "text": "模型推理时占用显存更小"
+        },
+        {
+          "label": "C",
+          "text": "模型推理时速度更快"
+        },
+        {
+          "label": "D",
+          "text": "模型推理时功耗更低"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 66,
+      "question": "以下哪几项是人工智能常见的应用方向？",
+      "options": [
+        {
+          "label": "A",
+          "text": "图像理解"
+        },
+        {
+          "label": "B",
+          "text": "语音合成"
+        },
+        {
+          "label": "C",
+          "text": "情感分析"
+        },
+        {
+          "label": "D",
+          "text": "机器翻译"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 67,
+      "question": "以下哪几项是人工智能的发展趋势？",
+      "options": [
+        {
+          "label": "A",
+          "text": "更完善的人工智能基础数据服务"
+        },
+        {
+          "label": "B",
+          "text": "更安全的数据共享"
+        },
+        {
+          "label": "C",
+          "text": "端-边-云全面发展的算力"
+        },
+        {
+          "label": "D",
+          "text": "更易用的框架"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 68,
+      "question": "以下哪几项是自然语言处理典型的应用场景？",
+      "options": [
+        {
+          "label": "A",
+          "text": "语义分割"
+        },
+        {
+          "label": "B",
+          "text": "机器翻译"
+        },
+        {
+          "label": "C",
+          "text": "人脸检测"
+        },
+        {
+          "label": "D",
+          "text": "对话机器人"
+        }
+      ],
+      "answer": [
+        "B",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 69,
+      "question": "以下哪几项属于语音交互服务的功能模块？",
+      "options": [
+        {
+          "label": "A",
+          "text": "A、实时语音转写"
+        },
+        {
+          "label": "B",
+          "text": "B、-句话识别"
+        },
+        {
+          "label": "C",
+          "text": "C、录音文件识别"
+        },
+        {
+          "label": "D",
+          "text": "D、语音合成"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 70,
+      "question": "以下哪几项因素会影响人脸识别的准确率？",
+      "options": [
+        {
+          "label": "A",
+          "text": "肤色"
+        },
+        {
+          "label": "B",
+          "text": "表情"
+        },
+        {
+          "label": "C",
+          "text": "佩戴眼镜"
+        },
+        {
+          "label": "D",
+          "text": "人脸角度"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 71,
+      "question": "以下哪些场景属于华为云内容审核服务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "质量审核"
+        },
+        {
+          "label": "B",
+          "text": "视频审核"
+        },
+        {
+          "label": "C",
+          "text": "图片审核"
+        },
+        {
+          "label": "D",
+          "text": "文本审核"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 72,
+      "question": "以下哪些场景属于华为云图像搜索服务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "商品图片搜索"
+        },
+        {
+          "label": "B",
+          "text": "商品推荐"
+        },
+        {
+          "label": "C",
+          "text": "智能相册"
+        },
+        {
+          "label": "D",
+          "text": "侵权图片定位"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 73,
+      "question": "以下哪些场尿属于华为云内容审核服务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "质量审核"
+        },
+        {
+          "label": "B",
+          "text": "视频审核"
+        },
+        {
+          "label": "C",
+          "text": "图片审核"
+        },
+        {
+          "label": "D",
+          "text": "文本审核"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 74,
+      "question": "以下哪些功能属于华为云语音交互服务?",
+      "options": [
+        {
+          "label": "A",
+          "text": "语音合成"
+        },
+        {
+          "label": "B",
+          "text": "录音文件识别"
+        },
+        {
+          "label": "C",
+          "text": "一句话识别"
+        },
+        {
+          "label": "D",
+          "text": "实时语音转写"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 75,
+      "question": "以下哪些功能属于自然语言处理中语言理解的范畴?",
+      "options": [
+        {
+          "label": "A",
+          "text": "文本分类"
+        },
+        {
+          "label": "B",
+          "text": "分词"
+        },
+        {
+          "label": "C",
+          "text": "情感分析"
+        },
+        {
+          "label": "D",
+          "text": "意图识别"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 76,
+      "question": "以下哪些任务属于中级计算机视觉任务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "分词"
+        },
+        {
+          "label": "B",
+          "text": "分类"
+        },
+        {
+          "label": "C",
+          "text": "检测"
+        },
+        {
+          "label": "D",
+          "text": "分割"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 77,
+      "question": "以下哪些选项属于华为的全栈AI解决方案中的组成部分?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ModelArts"
+        },
+        {
+          "label": "B",
+          "text": "Mindspore"
+        },
+        {
+          "label": "C",
+          "text": "CANN"
+        },
+        {
+          "label": "D",
+          "text": "鸿蒙"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 78,
+      "question": "以下哪些选项属于华为全栈AI解决方案中的应用使能层级?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ModelArts"
+        },
+        {
+          "label": "B",
+          "text": "行业智能体"
+        },
+        {
+          "label": "C",
+          "text": "盘古大模型"
+        },
+        {
+          "label": "D",
+          "text": "Mindx"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 79,
+      "question": "以下哪些选项属于模型压缩的方法?",
+      "options": [
+        {
+          "label": "A",
+          "text": "指令微调"
+        },
+        {
+          "label": "B",
+          "text": "网络剪枝"
+        },
+        {
+          "label": "C",
+          "text": "知识蒸馏"
+        },
+        {
+          "label": "D",
+          "text": "网络量化"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 80,
+      "question": "以下哪些选项属于模型压缩的方法？",
+      "options": [
+        {
+          "label": "A",
+          "text": "A、指令微调"
+        },
+        {
+          "label": "B",
+          "text": "B、网络剪枝"
+        },
+        {
+          "label": "C",
+          "text": "C、知识蒸馏"
+        },
+        {
+          "label": "D",
+          "text": "D、网络量化"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 81,
+      "question": "以下哪些因素是在做AI应用测试时需要考虑的？",
+      "options": [
+        {
+          "label": "A",
+          "text": "准确率"
+        },
+        {
+          "label": "B",
+          "text": "功耗"
+        },
+        {
+          "label": "C",
+          "text": "性能"
+        },
+        {
+          "label": "D",
+          "text": "安全"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 82,
+      "question": "以下哪些应用场景属于华为云语音交互服务?",
+      "options": [
+        {
+          "label": "A",
+          "text": "文本翻译"
+        },
+        {
+          "label": "B",
+          "text": "有声读物"
+        },
+        {
+          "label": "C",
+          "text": "直播实时字幕"
+        },
+        {
+          "label": "D",
+          "text": "智能电话回访"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 83,
+      "question": "以下哪些应用场景属于华为云语音交互服务？",
+      "options": [
+        {
+          "label": "A",
+          "text": "智能外呼"
+        },
+        {
+          "label": "B",
+          "text": "客服质检"
+        },
+        {
+          "label": "C",
+          "text": "情感分析"
+        },
+        {
+          "label": "D",
+          "text": "人机交互"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 84,
+      "question": "以下哪些应用场景属于华为云自然语言处理服务?",
+      "options": [
+        {
+          "label": "A",
+          "text": "热词挖掘"
+        },
+        {
+          "label": "B",
+          "text": "场景分析"
+        },
+        {
+          "label": "C",
+          "text": "语义匹配"
+        },
+        {
+          "label": "D",
+          "text": "信息抽取"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 85,
+      "question": "以下应用中，哪些使用了计算机视觉的技术？",
+      "options": [
+        {
+          "label": "A",
+          "text": "以图搜图"
+        },
+        {
+          "label": "B",
+          "text": "障碍物的躲避和检测"
+        },
+        {
+          "label": "C",
+          "text": "文本情感分类"
+        },
+        {
+          "label": "D",
+          "text": "制高点监控应用"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 86,
+      "question": "语音交互主要可分为语音理解和语音合成两大范畴，如下哪几项场景中，运用了语音合成的技术?",
+      "options": [
+        {
+          "label": "A",
+          "text": "实时字幕"
+        },
+        {
+          "label": "B",
+          "text": "会议记录"
+        },
+        {
+          "label": "C",
+          "text": "电话回访"
+        },
+        {
+          "label": "D",
+          "text": "有声阅读"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 87,
+      "question": "在ModelArts完成AI应用的创建后，可将其部署为边缘服务，受到设备,时延与精度的限制，模型可能会经过以下哪些操作?",
+      "options": [
+        {
+          "label": "A",
+          "text": "网络蒸馏"
+        },
+        {
+          "label": "B",
+          "text": "模型枝剪"
+        },
+        {
+          "label": "C",
+          "text": "模型量代"
+        },
+        {
+          "label": "D",
+          "text": "测试床验证"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 88,
+      "question": "在ModelArts完成AI应用的创建后，可将其部署为边缘服务，受到设备，时延与精度的限制，模型可能会经过以下哪些操作？",
+      "options": [
+        {
+          "label": "A",
+          "text": "A、网络蒸馏"
+        },
+        {
+          "label": "B",
+          "text": "B、模型枝剪"
+        },
+        {
+          "label": "C",
+          "text": "C、模型量化"
+        },
+        {
+          "label": "D",
+          "text": "D、测试床验证"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 89,
+      "question": "在ModelArts中，可以使用哪些方式管理训练作业？",
+      "options": [
+        {
+          "label": "A",
+          "text": "控制台"
+        },
+        {
+          "label": "B",
+          "text": "JupyterNotebook"
+        },
+        {
+          "label": "C",
+          "text": "命令行工具"
+        },
+        {
+          "label": "D",
+          "text": "DevEcoStudio"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 90,
+      "question": "在机器学习领域，特征因子分析作为特征工程的一部分，通过分析输入数据的哪些特征因子会影响模型性能，从而确定数据构建的标准",
+      "options": [
+        {
+          "label": "A",
+          "text": "和规范。以下哪几项是影响图像识别模型性能的特征因子？"
+        },
+        {
+          "label": "B",
+          "text": "A、图像曝光度"
+        },
+        {
+          "label": "C",
+          "text": "B、图像主体位置"
+        },
+        {
+          "label": "D",
+          "text": "C、色彩饱和度"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 91,
+      "question": "在金融领域，人工智能技术的应用可以取得以下哪些成效?",
+      "options": [
+        {
+          "label": "A",
+          "text": "智能风控"
+        },
+        {
+          "label": "B",
+          "text": "智能支付"
+        },
+        {
+          "label": "C",
+          "text": "智能理赔"
+        },
+        {
+          "label": "D",
+          "text": "智能投顾"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 92,
+      "question": "在实际AI应用场景中，可根据特征因子设置约束条件，引导用户拍摄高质量图片，提升识别率。比如人脸识别时，可以设置以下哪几项约束条件以提高拍摄照片质量和模型识别率？",
+      "options": [
+        {
+          "label": "A",
+          "text": "光照条件：良好的光照条件可以提供清晰、均匀的照明，减少阴影和反光，从而提供更好的人脸图像质量"
+        },
+        {
+          "label": "B",
+          "text": "非遮挡条件：在拍摄照片时，要尽量确保人脸没有被遮挡，比如佩戴帽子、眼镜、口罩或其他物体等"
+        },
+        {
+          "label": "C",
+          "text": "表情和设备：建议拍摄时使用同一套图像采集设备并且保持同一表情，保证样本一致性"
+        },
+        {
+          "label": "D",
+          "text": "姿势和距离：建议拍摄时尽量保持面朝正前方的姿势，避免过大或过小的距离"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 93,
+      "question": "在数据准备阶段，可采用两种常用的数据集构建方法获得更全面和丰富的数据，从而提高模型的泛化性能：一是收集一批初始的训练数据集，让模型在训练初期有一定的基础数据，能够学习到一些基本的模式和规律。二是将模型在线上应用过程中收集到的实时数据反馈到模型的训练过程中，用于模型的改进和优化。基于以上描述，模型训练数据采集方式分为以下哪两种？",
+      "options": [
+        {
+          "label": "A",
+          "text": "冷启动数据采集"
+        },
+        {
+          "label": "B",
+          "text": "热启动数据采集"
+        },
+        {
+          "label": "C",
+          "text": "线上数据回流"
+        },
+        {
+          "label": "D",
+          "text": "离线数据收集"
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 94,
+      "question": "在完成AI应用的创建后,可在\"部署上线\"页面对AI应用进行部器。ModelArts支持如下哪几种部署类型?",
+      "options": [
+        {
+          "label": "A",
+          "text": "在线服务"
+        },
+        {
+          "label": "B",
+          "text": "批量服务"
+        },
+        {
+          "label": "C",
+          "text": "边缘服务"
+        },
+        {
+          "label": "D",
+          "text": "离线服务"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 95,
+      "question": "在医疗领域，人工智能技术的应用可以实切以下哪些成效？",
+      "options": [
+        {
+          "label": "A",
+          "text": "病灶识别与标注，减少重复性工作"
+        },
+        {
+          "label": "B",
+          "text": "降低发现候选药物所需时长"
+        },
+        {
+          "label": "C",
+          "text": "医疗影像辅助诊断"
+        },
+        {
+          "label": "D",
+          "text": "电子病历分析"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 96,
+      "question": "在医疗领域，人工智能技术的应用可以实现以下哪些成效？",
+      "options": [
+        {
+          "label": "A",
+          "text": "病灶识别与标注，减少重复性工作"
+        },
+        {
+          "label": "B",
+          "text": "降低发现候选药物所需时长"
+        },
+        {
+          "label": "C",
+          "text": "医疗影像辅助诊断"
+        },
+        {
+          "label": "D",
+          "text": "电子病历分析"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 97,
+      "question": "在正式的会议和讲座中，可以通过自然语言处理和语音识别技术，自动将会议中发言者的录音转化为文字，同时自动生成一份包含会议",
+      "options": [
+        {
+          "label": "A",
+          "text": "关键信息的摘要，以上应用场景主要使用了哪几项人工智能技术？"
+        },
+        {
+          "label": "B",
+          "text": "A、语音合成"
+        },
+        {
+          "label": "C",
+          "text": "B、文本摘要"
+        },
+        {
+          "label": "D",
+          "text": "C、语音识别"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 98,
+      "question": "智慧城市的打造可以实现以下哪些功能？",
+      "options": [
+        {
+          "label": "A",
+          "text": "全城感知"
+        },
+        {
+          "label": "B",
+          "text": "全城预警"
+        },
+        {
+          "label": "C",
+          "text": "全城检索"
+        },
+        {
+          "label": "D",
+          "text": "全城办同"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 99,
+      "question": "智慧园区系统适合部署在重要的场所或园区中，从而实现对园区中的人员和物品进行统一管控。如有人员非法闯入园区，园区中部署了AI算法的门岗摄像头会及时识别出非法人员的外貌衣着等特征，然后联动不同区域的摄像头统计出非法人员的行动轨迹，并将其报告给调度室，必要时会联动园区的扩音设备对非法人员进行驱离。以上场景中，主要使用了以下哪几项人工智能技术?",
+      "options": [
+        {
+          "label": "A",
+          "text": "视觉追踪"
+        },
+        {
+          "label": "B",
+          "text": "语音识别"
+        },
+        {
+          "label": "C",
+          "text": "物体检测"
+        },
+        {
+          "label": "D",
+          "text": "图像修复"
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 100,
+      "question": "中文自然语言处理常常面临歧义的挑战，比如\"你这个人太不够意思，我都不知道你是什么意思，如果你明白他的意思，就该意思意思”，同一个“意思”，具有不同含义。该场景反映了中文自然语言处理中的哪一项难点?",
+      "options": [
+        {
+          "label": "A",
+          "text": "句法歧义"
+        },
+        {
+          "label": "B",
+          "text": "语义歧义心"
+        },
+        {
+          "label": "C",
+          "text": "词法歧义"
+        },
+        {
+          "label": "D",
+          "text": "语境歧义"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "points": 3
+    },
+    {
+      "id": 101,
+      "question": "自动驾驶已经成为汽车未来发展的主要方向，而计算机视觉是实现自动驾驶的核心技术之一。通过计算机视觉技术对车身摄像头采集的图像进行处理，可以在像素级颗粒度上对行人，车辆，道路，交通指示灯等物体进行识别。以上场景主要用了以下哪一项计算机视觉技术?",
+      "options": [
+        {
+          "label": "A",
+          "text": "超分辨重建"
+        },
+        {
+          "label": "B",
+          "text": "图像修复"
+        },
+        {
+          "label": "C",
+          "text": "物体检测"
+        },
+        {
+          "label": "D",
+          "text": "图像分割"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 102,
+      "question": "自然语言处理的应用场景包括以下哪几项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "AI写诗"
+        },
+        {
+          "label": "B",
+          "text": "实体抽取"
+        },
+        {
+          "label": "C",
+          "text": "智能问答"
+        },
+        {
+          "label": "D",
+          "text": "文字识别"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "points": 3
+    },
+    {
+      "id": 103,
+      "question": "自然语言处理主要可分为语言理解和语言生成两大范畴，如下自然语言处理任务中，属于语言生成的有哪几项?",
+      "options": [
+        {
+          "label": "A",
+          "text": "意图识别"
+        },
+        {
+          "label": "B",
+          "text": "文本生成"
+        },
+        {
+          "label": "C",
+          "text": "文本纠错"
+        },
+        {
+          "label": "D",
+          "text": "信息抽取"
+        }
+      ],
+      "answer": [
+        "B",
+        "D"
+      ],
+      "points": 3
+    },
+    {
+      "id": 104,
+      "question": "自然语言处理主要可分为语言理解和语言生成两大范畴，如下自然语言处理任务中，属于语言生成的有哪几项？",
+      "options": [
+        {
+          "label": "A",
+          "text": "意图识别"
+        },
+        {
+          "label": "B",
+          "text": "文本生成"
+        },
+        {
+          "label": "C",
+          "text": "文本纠错"
+        },
+        {
+          "label": "D",
+          "text": "信息抽取"
+        }
+      ],
+      "answer": [
+        "B",
+        "D"
+      ],
+      "points": 3
+    }
+  ]
+}

@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HCCDA-AI刷题系统</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 10px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header h1 {
+            font-size: 24px;
+        }
+
+        .score-display {
+            background: rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .main {
+            display: flex;
+            min-height: 600px;
+        }
+
+        .sidebar {
+            width: 200px;
+            background: #f5f5f5;
+            border-right: 1px solid #ddd;
+            overflow-y: auto;
+            padding: 15px;
+        }
+
+        .category-btn {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 8px;
+            border: 2px solid transparent;
+            border-radius: 6px;
+            background: white;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+            text-align: left;
+        }
+
+        .category-btn:hover {
+            background: #e8e8e8;
+        }
+
+        .category-btn.active {
+            border-color: #667eea;
+            background: #667eea;
+            color: white;
+        }
+
+        .content {
+            flex: 1;
+            padding: 30px;
+            overflow-y: auto;
+        }
+
+        .view {
+            display: none;
+        }
+
+        .view.active {
+            display: block;
+        }
+
+        .home-view {
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .home-view h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .stat-card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .stat-card h3 {
+            color: #999;
+            font-size: 12px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .stat-card .number {
+            font-size: 28px;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .question-container {
+            margin-bottom: 30px;
+        }
+
+        .question-header {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .question-text {
+            font-size: 16px;
+            font-weight: 500;
+            color: #333;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .option {
+            padding: 12px 15px;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: white;
+            display: flex;
+            align-items: center;
+        }
+
+        .option:hover {
+            border-color: #667eea;
+            background: #f9f9ff;
+        }
+
+        .option.selected {
+            border-color: #667eea;
+            background: #667eea;
+            color: white;
+        }
+
+        .option.correct {
+            border-color: #4caf50;
+            background: #4caf50;
+            color: white;
+        }
+
+        .option.wrong {
+            border-color: #f44336;
+            background: #f44336;
+            color: white;
+        }
+
+        .option input[type="checkbox"],
+        .option input[type="radio"] {
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        .option-text {
+            flex: 1;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 6px;
+            background: #ddd;
+            border-radius: 3px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: #667eea;
+            transition: width 0.3s;
+        }
+
+        @media (max-width: 768px) {
+            .main {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+                border-right: none;
+                border-bottom: 1px solid #ddd;
+                display: flex;
+                overflow-x: auto;
+                padding: 10px;
+            }
+
+            .category-btn {
+                flex-shrink: 0;
+                min-width: 100px;
+                margin-bottom: 0;
+                margin-right: 8px;
+            }
+
+            .content {
+                padding: 15px;
+            }
+
+            .header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .stats {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 HCCDA-AI刷题系统</h1>
+            <div class="score-display">
+                总分: <span id="totalScore">0</span> / <span id="maxScore">0</span>
+            </div>
+        </div>
+
+        <div class="main">
+            <div class="sidebar">
+                <button class="category-btn active" onclick="showHome()">📊 首页</button>
+                <button class="category-btn" onclick="switchCategory('exam')">🎯 模拟考试</button>
+                <button class="category-btn" onclick="switchCategory('judgement')">✓ 判断题</button>
+                <button class="category-btn" onclick="switchCategory('single_choice')">◯ 单选题</button>
+                <button class="category-btn" onclick="switchCategory('multiple_choice')">□ 多选题</button>
+            </div>
+
+            <div class="content">
+                <!-- 首页 -->
+                <div id="home" class="view active">
+                    <div class="home-view">
+                        <h2>欢迎来到HCCDA-AI考试刷题系统</h2>
+                        <p style="color: #999; margin-bottom: 40px; font-size: 16px;">点击左侧选择题型开始做题</p>
+
+                        <div class="stats">
+                            <div class="stat-card">
+                                <h3>判断题</h3>
+                                <div class="number" id="stat-judge">0/0</div>
+                            </div>
+                            <div class="stat-card">
+                                <h3>单选题</h3>
+                                <div class="number" id="stat-single">0/0</div>
+                            </div>
+                            <div class="stat-card">
+                                <h3>多选题</h3>
+                                <div class="number" id="stat-multi">0/0</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 题目视图 -->
+                <div id="quiz" class="view"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 示例题库数据
+        let quizData = {
+            judgement: [
+                { id: 1, question: 'AI是未来发展的重要方向', answer: true, points: 1 },
+                { id: 2, question: 'HCCDA仅用于芯片设计', answer: false, points: 1 }
+            ],
+            single_choice: [
+                {
+                    id: 1,
+                    question: '以下哪项不是AI的应用领域?',
+                    options: [
+                        { label: 'A', text: '自然语言处理' },
+                        { label: 'B', text: '计算机视觉' },
+                        { label: 'C', text: '体育运动' },
+                        { label: 'D', text: '机器学习' }
+                    ],
+                    answer: 'C',
+                    points: 2
+                },
+                {
+                    id: 2,
+                    question: 'HCCDA的全称是什么?',
+                    options: [
+                        { label: 'A', text: 'Huawei Cloud Computing Design Architecture' },
+                        { label: 'B', text: 'Huawei Chip Computing Design Architecture' },
+                        { label: 'C', text: 'Huawei Circuit Computing Design Architecture' },
+                        { label: 'D', text: 'Huawei Cryptography Computing Design Architecture' }
+                    ],
+                    answer: 'B',
+                    points: 2
+                }
+            ],
+            multiple_choice: [
+                {
+                    id: 1,
+                    question: '以下哪些是深度学习框架?',
+                    options: [
+                        { label: 'A', text: 'TensorFlow' },
+                        { label: 'B', text: 'PyTorch' },
+                        { label: 'C', text: 'Excel' },
+                        { label: 'D', text: 'Keras' }
+                    ],
+                    answer: ['A', 'B', 'D'],
+                    points: 3
+                }
+            ]
+        };
+
+        let currentCategory = null;
+        let userAnswers = {};
+        let examMode = false;  // 是否在考试模式
+        let examSubmitted = false;  // 考试是否已交卷
+
+        // 初始化
+        function init() {
+            updateStats();
+
+            // 尝试从本地加载quiz_data.json
+            fetch('quiz_data.json')
+                .then(r => r.json())
+                .then(data => {
+                    // 只保留这三个类型
+                    quizData = {
+                        judgement: data.judgement || [],
+                        single_choice: data.single_choice || [],
+                        multiple_choice: data.multiple_choice || []
+                    };
+                    updateStats();
+                    console.log('✅ 题库已加载');
+                })
+                .catch(e => console.log('使用示例数据', e));
+        }
+
+        function showHome() {
+            currentCategory = null;
+            document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+            document.querySelector('.category-btn').classList.add('active');
+            document.getElementById('home').classList.add('active');
+            document.getElementById('quiz').classList.remove('active');
+            updateStats();
+        }
+
+        function switchCategory(category) {
+            currentCategory = category;
+            document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+            event.target.classList.add('active');
+
+            document.getElementById('home').classList.remove('active');
+            document.getElementById('quiz').classList.add('active');
+
+            if (category === 'exam') {
+                examMode = true;
+                examSubmitted = false;
+                startExam();
+            } else {
+                examMode = false;
+                examSubmitted = false;
+                renderQuiz(category);
+            }
+        }
+
+        function startExam() {
+            // 定义模拟考试的题量
+            const examConfig = {
+                judgement: 15,      // 判断15题
+                single_choice: 20,  // 单选20题
+                multiple_choice: 15 // 多选15题
+            };
+
+            const allQuestions = [];
+            let examId = 0;
+
+            // 1. 先添加判断题（从判断题中随机选15题）
+            const judgementQuestions = [...quizData.judgement].sort(() => Math.random() - 0.5);
+            for (let i = 0; i < Math.min(examConfig.judgement, judgementQuestions.length); i++) {
+                allQuestions.push({
+                    ...judgementQuestions[i],
+                    type: 'judgement',
+                    examId: examId++
+                });
+            }
+
+            // 2. 再添加单选题（从单选题中随机选20题）
+            const singleQuestions = [...quizData.single_choice].sort(() => Math.random() - 0.5);
+            for (let i = 0; i < Math.min(examConfig.single_choice, singleQuestions.length); i++) {
+                allQuestions.push({
+                    ...singleQuestions[i],
+                    type: 'single_choice',
+                    examId: examId++
+                });
+            }
+
+            // 3. 最后添加多选题（从多选题中随机选15题）
+            const multiQuestions = [...quizData.multiple_choice].sort(() => Math.random() - 0.5);
+            for (let i = 0; i < Math.min(examConfig.multiple_choice, multiQuestions.length); i++) {
+                allQuestions.push({
+                    ...multiQuestions[i],
+                    type: 'multiple_choice',
+                    examId: examId++
+                });
+            }
+
+            // 为了方便查询，暂时替换quizData.exam
+            quizData.exam = allQuestions;
+            renderQuiz('exam');
+        }
+
+        function renderQuiz(category) {
+            const questions = quizData[category] || [];
+            let html = `<div class="progress-bar"><div class="progress-fill" style="width: ${getProgress(category)}%"></div></div>`;
+
+            questions.forEach((q, idx) => {
+                // 处理exam类型的key
+                const key = category === 'exam' ? `exam-${q.examId}` : `${category}-${q.id}`;
+
+                html += `<div class="question-container">
+                    <div class="question-header">
+                        <span>第 ${idx + 1} / ${questions.length} 题</span>
+                        <span style="color: #999">+${q.points}分</span>
+                    </div>
+                    <div class="question-text">${q.question}</div>`;
+
+                const qType = category === 'exam' ? q.type : category;
+                if (qType === 'judgement') {
+                    html += renderJudgement(q, key);
+                } else if (qType === 'single_choice') {
+                    html += renderSingleChoice(q, key);
+                } else if (qType === 'multiple_choice') {
+                    html += renderMultipleChoice(q, key);
+                }
+
+                html += `</div>`;
+            });
+
+            // 模拟考试模式下，在最后添加交卷按钮
+            if (category === 'exam' && !examSubmitted) {
+                html += `<div style="margin-top: 30px; text-align: center;">
+                    <button class="btn btn-primary" style="padding: 12px 40px; font-size: 16px;" onclick="submitExam()">交卷</button>
+                </div>`;
+            }
+
+            document.getElementById('quiz').innerHTML = html;
+        }
+
+        function renderJudgement(q, key) {
+            const userAnswer = userAnswers[key];
+            let html = `<div class="options">`;
+
+            ['正确', '错误'].forEach((label, idx) => {
+                const isTrue = idx === 0;
+                let className = 'option';
+                let checked = '';
+
+                // 只在非考试模式或交卷后才显示对错
+                if (!examMode || examSubmitted) {
+                    if (userAnswer !== undefined) {
+                        if (userAnswer === isTrue && isTrue === q.answer) className += ' correct';
+                        else if (userAnswer === isTrue) className += ' wrong';
+                    }
+                }
+
+                if (userAnswer === isTrue) {
+                    checked = 'checked';
+                    className += ' selected';
+                }
+
+                html += `<label class="${className}">
+                    <input type="radio" name="${key}" value="${isTrue}" ${checked} onchange="recordAnswer('${key}', ${isTrue})">
+                    <span class="option-text">${label}</span>
+                </label>`;
+            });
+
+            html += `</div>`;
+            return html;
+        }
+
+        function renderSingleChoice(q, key) {
+            const userAnswer = userAnswers[key];
+            let html = `<div class="options">`;
+
+            if (!q.options || q.options.length === 0) {
+                html += '<p style="color: #999;">无可用选项</p>';
+            } else {
+                q.options.forEach(opt => {
+                    let className = 'option';
+                    let checked = '';
+
+                    // 只在非考试模式或交卷后才显示对错
+                    if (!examMode || examSubmitted) {
+                        if (userAnswer !== undefined) {
+                            if (userAnswer === opt.label && opt.label === q.answer) className += ' correct';
+                            else if (userAnswer === opt.label) className += ' wrong';
+                        }
+                    }
+
+                    if (userAnswer === opt.label) {
+                        checked = 'checked';
+                        className += ' selected';
+                    }
+
+                    html += `<label class="${className}">
+                        <input type="radio" name="${key}" value="${opt.label}" ${checked} onchange="recordAnswer('${key}', '${opt.label}')">
+                        <span class="option-text"><strong>${opt.label}.</strong> ${opt.text}</span>
+                    </label>`;
+                });
+            }
+
+            html += `</div>`;
+            return html;
+        }
+
+        function renderMultipleChoice(q, key) {
+            const userAnswer = userAnswers[key] || [];
+            let html = `<div class="options">`;
+
+            if (!q.options || q.options.length === 0) {
+                html += '<p style="color: #999;">无可用选项</p>';
+            } else {
+                q.options.forEach(opt => {
+                    let className = 'option';
+                    let checked = '';
+
+                    const isSelected = userAnswer.includes(opt.label);
+                    const isCorrect = q.answer && q.answer.includes(opt.label);
+
+                    // 只在非考试模式或交卷后才显示对错
+                    if (!examMode || examSubmitted) {
+                        if (userAnswer.length > 0) {
+                            if (isSelected && isCorrect) className += ' correct';
+                            else if (isSelected && !isCorrect) className += ' wrong';
+                        }
+                    }
+
+                    if (isSelected) {
+                        checked = 'checked';
+                        className += ' selected';
+                    }
+
+                    html += `<label class="${className}">
+                        <input type="checkbox" name="${key}" value="${opt.label}" ${checked} onchange="recordMultiAnswer('${key}')">
+                        <span class="option-text"><strong>${opt.label}.</strong> ${opt.text}</span>
+                    </label>`;
+                });
+            }
+
+            html += `</div>`;
+            return html;
+        }
+
+        function recordAnswer(key, value) {
+            userAnswers[key] = value;
+            updateStats();
+            if (examMode && !examSubmitted) {
+                // 考试模式下只更新但不重新渲染
+                updateStats();
+            } else {
+                renderQuiz(currentCategory);
+            }
+        }
+
+        function recordMultiAnswer(key) {
+            const checkboxes = document.querySelectorAll(`input[name="${key}"]:checked`);
+            userAnswers[key] = Array.from(checkboxes).map(c => c.value);
+            updateStats();
+            if (examMode && !examSubmitted) {
+                // 考试模式下只更新但不重新渲染
+                updateStats();
+            } else {
+                renderQuiz(currentCategory);
+            }
+        }
+
+        function submitExam() {
+            examSubmitted = true;
+            renderQuiz('exam');
+            // 滚动到顶部
+            document.querySelector('.content').scrollTop = 0;
+        }
+
+        function updateStats() {
+            const categories = ['judgement', 'single_choice', 'multiple_choice'];
+            let totalScore = 0, maxScore = 0;
+
+            categories.forEach(cat => {
+                const questions = quizData[cat] || [];
+                let correct = 0;
+
+                questions.forEach(q => {
+                    const key = `${cat}-${q.id}`;
+                    maxScore += q.points;
+
+                    if (userAnswers[key] !== undefined) {
+                        if (cat === 'multiple_choice') {
+                            if (JSON.stringify(userAnswers[key].sort()) === JSON.stringify(q.answer.sort())) {
+                                correct++;
+                            }
+                        } else {
+                            if (userAnswers[key] === q.answer) {
+                                correct++;
+                            }
+                        }
+                    }
+                });
+
+                totalScore += correct * (questions[0]?.points || 1);
+
+                const statId = cat === 'judgement' ? 'judge' : cat === 'single_choice' ? 'single' : 'multi';
+                document.getElementById(`stat-${statId}`).textContent = `${correct}/${questions.length}`;
+            });
+
+            document.getElementById('totalScore').textContent = totalScore;
+            document.getElementById('maxScore').textContent = maxScore;
+        }
+
+        function getProgress(category) {
+            const questions = quizData[category] || [];
+            if (questions.length === 0) return 0;
+
+            let answered = 0;
+            questions.forEach(q => {
+                const key = category === 'exam' ? `exam-${q.examId}` : `${category}-${q.id}`;
+                if (userAnswers[key] !== undefined) answered++;
+            });
+
+            return (answered / questions.length) * 100;
+        }
+
+        init();
+    </script>
+</body>
+</html>
